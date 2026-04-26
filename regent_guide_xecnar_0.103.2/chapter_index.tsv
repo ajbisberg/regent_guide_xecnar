@@ -1,0 +1,9 @@
+chapter_id	title	source_heading	file	topics
+01	Intro and Macro Plan	Preface and The overall macro idea	chapters/01_intro_and_macro.md	macro,early_game,neow
+02	Neow Bonus	Neow bonus (Analysis is only for Regent, some ideas can be generally true but not all of them):	chapters/02_neow_bonus.md	neow,opening,pathing
+03	Card Evaluations	Regent cards:	chapters/03_card_evaluations.md	cards,picks,synergies
+04	Act 1 Macro and Pathing	Act 1 macro with pathing examples:	chapters/04_act_1_macro_and_pathing.md	act_1,pathing,potions,shops
+05	Star Economy	Star Economy and how to build your deck to be more consistent:	chapters/05_star_economy.md	stars,consistency,deckbuilding
+06	Dangerous Enemies	Dangerous enemies that need to be respected and prepared for:	chapters/06_dangerous_enemies.md	enemies,matchups,preparation
+07	Micro Mistakes	Common (?) micro mistakes:	chapters/07_micro_mistakes.md	micro,execution,combat
+08	FAQ	FAQs:	chapters/08_faq.md	faq,troubleshooting

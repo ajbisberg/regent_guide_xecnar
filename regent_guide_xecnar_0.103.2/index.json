@@ -1,0 +1,3013 @@
+{
+  "metadata": {
+    "guide_name": "regent_guide_xecnar_0.103.2",
+    "game": "Slay the Spire 2",
+    "character": "Regent",
+    "version": "0.103.2",
+    "source_image": "xecnar-guide.png",
+    "header_text": "Regent cards 0.103.2 - unordered within \"tiers\"",
+    "card_count": 82,
+    "tier_count": 11
+  },
+  "tiers": [
+    {
+      "name": "\"The cards\" - Completely overstatted",
+      "folder": "01_the_cards_completely_overstatted",
+      "card_count": 7,
+      "cards": [
+        "Astral Pulse",
+        "Big Bang",
+        "Reflect",
+        "Bulwark",
+        "Crash Landing",
+        "GUARDS!!!",
+        "Meteor Shower"
+      ]
+    },
+    {
+      "name": "Broken block engine",
+      "folder": "02_broken_block_engine",
+      "card_count": 2,
+      "cards": [
+        "Child of the Stars",
+        "Pillar of Creation"
+      ]
+    },
+    {
+      "name": "Very strong powers - worth picking even early",
+      "folder": "03_very_strong_powers_worth_picking_even_early",
+      "card_count": 3,
+      "cards": [
+        "Spectrum Shift",
+        "Void Form",
+        "Tyranny"
+      ]
+    },
+    {
+      "name": "Generally good (Gamble is only good upgraded)",
+      "folder": "04_generally_good",
+      "card_count": 14,
+      "cards": [
+        "Convergence",
+        "CHARGE!!",
+        "Bundle of Joy",
+        "Dying Star",
+        "Gamma Blast",
+        "Gather Light",
+        "Glow",
+        "Know Thy Place",
+        "Particle Wall",
+        "Quasar",
+        "Radiate",
+        "Bombardment",
+        "The Sealed Throne",
+        "Royal Gamble"
+      ]
+    },
+    {
+      "name": "Good early game - pick 1 or 2 if there's no overstatted cards yet",
+      "folder": "05_good_early_game",
+      "card_count": 4,
+      "cards": [
+        "Collision Course",
+        "Cloak of Stars",
+        "Refine Blade",
+        "Wrought in War"
+      ]
+    },
+    {
+      "name": "Strong powers but a bit harder to carry early",
+      "folder": "06_strong_powers_but_harder_to_carry_early",
+      "card_count": 2,
+      "cards": [
+        "Orbit",
+        "Royalties"
+      ]
+    },
+    {
+      "name": "Mediocre - preferably skip but you have to add something to the base deck at some point",
+      "folder": "07_mediocre",
+      "card_count": 9,
+      "cards": [
+        "Celestial Might",
+        "Crescent Spear",
+        "Cosmic Indifference",
+        "Glitterstream",
+        "Hegemony",
+        "Manifest Authority",
+        "Patter",
+        "Crush Under",
+        "Knockout Blow"
+      ]
+    },
+    {
+      "name": "Good boss damage",
+      "folder": "08_good_boss_damage",
+      "card_count": 3,
+      "cards": [
+        "Arsenal",
+        "Kingly Kick",
+        "Supermassive"
+      ]
+    },
+    {
+      "name": "Desperate boss damage",
+      "folder": "09_desperate_boss_damage",
+      "card_count": 6,
+      "cards": [
+        "Beat into Shape",
+        "Devastate",
+        "Kingly Punch",
+        "Furnace",
+        "Sword Sage",
+        "The Smith"
+      ]
+    },
+    {
+      "name": "Some niche uses",
+      "folder": "10_some_niche_uses",
+      "card_count": 18,
+      "cards": [
+        "Black Hole",
+        "Heirloom Hammer",
+        "Seeking Edge",
+        "Comet",
+        "Foregone Conclusion",
+        "Glimmer",
+        "Heavenly Drill",
+        "Lunar Blast",
+        "Make It So",
+        "Pale Blue Dot",
+        "Parry",
+        "Hidden Cache",
+        "Genesis",
+        "Alignment",
+        "BEGONE!",
+        "Stardust",
+        "Summon Forth",
+        "Decisions, Decisions"
+      ]
+    },
+    {
+      "name": "Skip in most cases",
+      "folder": "11_skip_in_most_cases",
+      "card_count": 14,
+      "cards": [
+        "Conqueror",
+        "Neutron Aegis",
+        "Monarch's Gaze",
+        "Terraforming",
+        "Shining Strike",
+        "Solar Strike",
+        "Resonance",
+        "Prophesize",
+        "Guiding Star",
+        "I Am Invincible",
+        "Monologue",
+        "Photon Cut",
+        "Spoils of Battle",
+        "Seven Stars"
+      ]
+    }
+  ],
+  "cards": [
+    {
+      "name": "Astral Pulse",
+      "rarity": "common",
+      "type": "Attack",
+      "energy_cost": 0,
+      "star_cost": 3,
+      "description": "Deal 14 damage to ALL enemies.",
+      "tier": "\"The cards\" - Completely overstatted",
+      "tier_folder": "01_the_cards_completely_overstatted",
+      "tags": [
+        "aoe",
+        "attack",
+        "common"
+      ],
+      "slug": "astral_pulse",
+      "file": "01_the_cards_completely_overstatted/astral_pulse.md"
+    },
+    {
+      "name": "Big Bang",
+      "rarity": "rare",
+      "type": "Skill",
+      "energy_cost": 0,
+      "star_cost": null,
+      "description": "Draw 1 card. Gain 1 energy. Gain 1 vigor. Forge 5. Exhaust.",
+      "tier": "\"The cards\" - Completely overstatted",
+      "tier_folder": "01_the_cards_completely_overstatted",
+      "tags": [
+        "draw",
+        "forge",
+        "rare",
+        "skill"
+      ],
+      "slug": "big_bang",
+      "file": "01_the_cards_completely_overstatted/big_bang.md"
+    },
+    {
+      "name": "Reflect",
+      "rarity": "uncommon",
+      "type": "Skill",
+      "energy_cost": 1,
+      "star_cost": 3,
+      "description": "Gain 17 Block. Blocked attack damage is reflected to your attacker this turn.",
+      "tier": "\"The cards\" - Completely overstatted",
+      "tier_folder": "01_the_cards_completely_overstatted",
+      "tags": [
+        "block",
+        "skill",
+        "uncommon"
+      ],
+      "slug": "reflect",
+      "file": "01_the_cards_completely_overstatted/reflect.md"
+    },
+    {
+      "name": "Bulwark",
+      "rarity": "uncommon",
+      "type": "Skill",
+      "energy_cost": 2,
+      "star_cost": null,
+      "description": "Gain 13 Block. Forge 10.",
+      "tier": "\"The cards\" - Completely overstatted",
+      "tier_folder": "01_the_cards_completely_overstatted",
+      "tags": [
+        "block",
+        "forge",
+        "skill",
+        "uncommon"
+      ],
+      "slug": "bulwark",
+      "file": "01_the_cards_completely_overstatted/bulwark.md"
+    },
+    {
+      "name": "Crash Landing",
+      "rarity": "rare",
+      "type": "Attack",
+      "energy_cost": 1,
+      "star_cost": null,
+      "description": "Deal 21 damage to ALL enemies. Fill your Hand with Debris.",
+      "tier": "\"The cards\" - Completely overstatted",
+      "tier_folder": "01_the_cards_completely_overstatted",
+      "tags": [
+        "aoe",
+        "attack",
+        "rare"
+      ],
+      "slug": "crash_landing",
+      "file": "01_the_cards_completely_overstatted/crash_landing.md"
+    },
+    {
+      "name": "GUARDS!!!",
+      "rarity": "rare",
+      "type": "Skill",
+      "energy_cost": 2,
+      "star_cost": null,
+      "description": "Transform any number of cards in your Hand into Minion Sacrifice. Exhaust.",
+      "tier": "\"The cards\" - Completely overstatted",
+      "tier_folder": "01_the_cards_completely_overstatted",
+      "tags": [
+        "rare",
+        "skill",
+        "transform"
+      ],
+      "slug": "guards",
+      "file": "01_the_cards_completely_overstatted/guards.md"
+    },
+    {
+      "name": "Meteor Shower",
+      "rarity": "ancient",
+      "type": "Attack",
+      "energy_cost": 0,
+      "star_cost": 2,
+      "description": "Deal 14 damage to ALL enemies. Apply 2 Weak and 2 Vulnerable to ALL enemies.",
+      "tier": "\"The cards\" - Completely overstatted",
+      "tier_folder": "01_the_cards_completely_overstatted",
+      "tags": [
+        "ancient",
+        "aoe",
+        "attack",
+        "debuff"
+      ],
+      "slug": "meteor_shower",
+      "file": "01_the_cards_completely_overstatted/meteor_shower.md"
+    },
+    {
+      "name": "Child of the Stars",
+      "rarity": "uncommon",
+      "type": "Power",
+      "energy_cost": 1,
+      "star_cost": null,
+      "description": "Whenever you spend stars, gain 2 Block for each star spent.",
+      "tier": "Broken block engine",
+      "tier_folder": "02_broken_block_engine",
+      "tags": [
+        "block",
+        "block_engine",
+        "power",
+        "uncommon"
+      ],
+      "slug": "child_of_the_stars",
+      "file": "02_broken_block_engine/child_of_the_stars.md"
+    },
+    {
+      "name": "Pillar of Creation",
+      "rarity": "uncommon",
+      "type": "Power",
+      "energy_cost": 1,
+      "star_cost": null,
+      "description": "Whenever you create a card, gain 3 Block.",
+      "tier": "Broken block engine",
+      "tier_folder": "02_broken_block_engine",
+      "tags": [
+        "block",
+        "block_engine",
+        "card_generation",
+        "power",
+        "uncommon"
+      ],
+      "slug": "pillar_of_creation",
+      "file": "02_broken_block_engine/pillar_of_creation.md"
+    },
+    {
+      "name": "Spectrum Shift",
+      "rarity": "uncommon",
+      "type": "Power",
+      "energy_cost": 2,
+      "star_cost": null,
+      "description": "At the start of your turn, add 1 random Colorless card into your Hand.",
+      "tier": "Very strong powers - worth picking even early",
+      "tier_folder": "03_very_strong_powers_worth_picking_even_early",
+      "tags": [
+        "card_generation",
+        "colorless",
+        "power",
+        "uncommon"
+      ],
+      "slug": "spectrum_shift",
+      "file": "03_very_strong_powers_worth_picking_even_early/spectrum_shift.md"
+    },
+    {
+      "name": "Void Form",
+      "rarity": "rare",
+      "type": "Power",
+      "energy_cost": 3,
+      "star_cost": null,
+      "description": "End your turn. The first 2 cards you play each turn are free to play.",
+      "tier": "Very strong powers - worth picking even early",
+      "tier_folder": "03_very_strong_powers_worth_picking_even_early",
+      "tags": [
+        "power",
+        "rare"
+      ],
+      "slug": "void_form",
+      "file": "03_very_strong_powers_worth_picking_even_early/void_form.md"
+    },
+    {
+      "name": "Tyranny",
+      "rarity": "rare",
+      "type": "Power",
+      "energy_cost": 1,
+      "star_cost": null,
+      "description": "At the start of your turn, draw 1 card and Exhaust 1 card from your Hand.",
+      "tier": "Very strong powers - worth picking even early",
+      "tier_folder": "03_very_strong_powers_worth_picking_even_early",
+      "tags": [
+        "draw",
+        "power",
+        "rare"
+      ],
+      "slug": "tyranny",
+      "file": "03_very_strong_powers_worth_picking_even_early/tyranny.md"
+    },
+    {
+      "name": "Convergence",
+      "rarity": "uncommon",
+      "type": "Skill",
+      "energy_cost": 1,
+      "star_cost": null,
+      "description": "Next turn, gain 1 energy and 1 star. Retain your Hand this turn.",
+      "tier": "Generally good (Gamble is only good upgraded)",
+      "tier_folder": "04_generally_good",
+      "tags": [
+        "retain",
+        "skill",
+        "uncommon"
+      ],
+      "slug": "convergence",
+      "file": "04_generally_good/convergence.md"
+    },
+    {
+      "name": "CHARGE!!",
+      "rarity": "uncommon",
+      "type": "Skill",
+      "energy_cost": 1,
+      "star_cost": null,
+      "description": "Choose 2 cards in your Draw Pile to Transform into Minion Strikes.",
+      "tier": "Generally good (Gamble is only good upgraded)",
+      "tier_folder": "04_generally_good",
+      "tags": [
+        "draw",
+        "skill",
+        "transform",
+        "uncommon"
+      ],
+      "slug": "charge",
+      "file": "04_generally_good/charge.md"
+    },
+    {
+      "name": "Bundle of Joy",
+      "rarity": "rare",
+      "type": "Skill",
+      "energy_cost": 2,
+      "star_cost": null,
+      "description": "Add 3 random Colorless cards into your Hand. Exhaust.",
+      "tier": "Generally good (Gamble is only good upgraded)",
+      "tier_folder": "04_generally_good",
+      "tags": [
+        "card_generation",
+        "colorless",
+        "rare",
+        "skill"
+      ],
+      "slug": "bundle_of_joy",
+      "file": "04_generally_good/bundle_of_joy.md"
+    },
+    {
+      "name": "Dying Star",
+      "rarity": "uncommon",
+      "type": "Attack",
+      "energy_cost": 1,
+      "star_cost": 3,
+      "description": "Ethereal. Deal 9 damage to ALL enemies. ALL enemies lose 9 Strength this turn.",
+      "tier": "Generally good (Gamble is only good upgraded)",
+      "tier_folder": "04_generally_good",
+      "tags": [
+        "aoe",
+        "attack",
+        "strength",
+        "uncommon"
+      ],
+      "slug": "dying_star",
+      "file": "04_generally_good/dying_star.md"
+    },
+    {
+      "name": "Gamma Blast",
+      "rarity": "uncommon",
+      "type": "Attack",
+      "energy_cost": 0,
+      "star_cost": 3,
+      "description": "Deal 13 damage. Apply 2 Weak. Apply 2 Vulnerable.",
+      "tier": "Generally good (Gamble is only good upgraded)",
+      "tier_folder": "04_generally_good",
+      "tags": [
+        "attack",
+        "debuff",
+        "uncommon"
+      ],
+      "slug": "gamma_blast",
+      "file": "04_generally_good/gamma_blast.md"
+    },
+    {
+      "name": "Gather Light",
+      "rarity": "common",
+      "type": "Skill",
+      "energy_cost": 1,
+      "star_cost": null,
+      "description": "Gain 7 Block. Gain 1 star.",
+      "tier": "Generally good (Gamble is only good upgraded)",
+      "tier_folder": "04_generally_good",
+      "tags": [
+        "block",
+        "common",
+        "skill",
+        "star_gain"
+      ],
+      "slug": "gather_light",
+      "file": "04_generally_good/gather_light.md"
+    },
+    {
+      "name": "Glow",
+      "rarity": "common",
+      "type": "Skill",
+      "energy_cost": 1,
+      "star_cost": null,
+      "description": "Gain 1 star. Draw 2 cards.",
+      "tier": "Generally good (Gamble is only good upgraded)",
+      "tier_folder": "04_generally_good",
+      "tags": [
+        "common",
+        "draw",
+        "skill",
+        "star_gain"
+      ],
+      "slug": "glow",
+      "file": "04_generally_good/glow.md"
+    },
+    {
+      "name": "Know Thy Place",
+      "rarity": "common",
+      "type": "Skill",
+      "energy_cost": 0,
+      "star_cost": null,
+      "description": "Apply 1 Weak. Apply 1 Vulnerable. Exhaust.",
+      "tier": "Generally good (Gamble is only good upgraded)",
+      "tier_folder": "04_generally_good",
+      "tags": [
+        "common",
+        "debuff",
+        "skill"
+      ],
+      "slug": "know_thy_place",
+      "file": "04_generally_good/know_thy_place.md"
+    },
+    {
+      "name": "Particle Wall",
+      "rarity": "uncommon",
+      "type": "Skill",
+      "energy_cost": 0,
+      "star_cost": 2,
+      "description": "Gain 9 Block. Return this card to your Hand.",
+      "tier": "Generally good (Gamble is only good upgraded)",
+      "tier_folder": "04_generally_good",
+      "tags": [
+        "block",
+        "skill",
+        "uncommon"
+      ],
+      "slug": "particle_wall",
+      "file": "04_generally_good/particle_wall.md"
+    },
+    {
+      "name": "Quasar",
+      "rarity": "uncommon",
+      "type": "Skill",
+      "energy_cost": 0,
+      "star_cost": 2,
+      "description": "Choose 1 of 3 random Colorless cards to add into your Hand.",
+      "tier": "Generally good (Gamble is only good upgraded)",
+      "tier_folder": "04_generally_good",
+      "tags": [
+        "card_generation",
+        "colorless",
+        "skill",
+        "uncommon"
+      ],
+      "slug": "quasar",
+      "file": "04_generally_good/quasar.md"
+    },
+    {
+      "name": "Radiate",
+      "rarity": "uncommon",
+      "type": "Attack",
+      "energy_cost": 0,
+      "star_cost": null,
+      "description": "Deal 3 damage to ALL enemies for each star gained this turn.",
+      "tier": "Generally good (Gamble is only good upgraded)",
+      "tier_folder": "04_generally_good",
+      "tags": [
+        "aoe",
+        "attack",
+        "uncommon"
+      ],
+      "slug": "radiate",
+      "file": "04_generally_good/radiate.md"
+    },
+    {
+      "name": "Bombardment",
+      "rarity": "rare",
+      "type": "Attack",
+      "energy_cost": 3,
+      "star_cost": null,
+      "description": "Deal 18 damage. At the start of your turn, play this from the Exhaust Pile. Exhaust.",
+      "tier": "Generally good (Gamble is only good upgraded)",
+      "tier_folder": "04_generally_good",
+      "tags": [
+        "attack",
+        "rare"
+      ],
+      "slug": "bombardment",
+      "file": "04_generally_good/bombardment.md"
+    },
+    {
+      "name": "The Sealed Throne",
+      "rarity": "ancient",
+      "type": "Power",
+      "energy_cost": 1,
+      "star_cost": 3,
+      "description": "Whenever you play a card, gain 1 star.",
+      "tier": "Generally good (Gamble is only good upgraded)",
+      "tier_folder": "04_generally_good",
+      "tags": [
+        "ancient",
+        "power",
+        "star_gain"
+      ],
+      "slug": "the_sealed_throne",
+      "file": "04_generally_good/the_sealed_throne.md"
+    },
+    {
+      "name": "Royal Gamble",
+      "rarity": "uncommon",
+      "type": "Skill",
+      "energy_cost": 0,
+      "star_cost": 5,
+      "description": "Gain 9 stars. Exhaust.",
+      "tier": "Generally good (Gamble is only good upgraded)",
+      "tier_folder": "04_generally_good",
+      "tags": [
+        "skill",
+        "star_gain",
+        "uncommon"
+      ],
+      "slug": "royal_gamble",
+      "file": "04_generally_good/royal_gamble.md"
+    },
+    {
+      "name": "Collision Course",
+      "rarity": "common",
+      "type": "Attack",
+      "energy_cost": 0,
+      "star_cost": null,
+      "description": "Deal 9 damage. Add a Debris into your Hand.",
+      "tier": "Good early game - pick 1 or 2 if there's no overstatted cards yet",
+      "tier_folder": "05_good_early_game",
+      "tags": [
+        "attack",
+        "card_generation",
+        "common",
+        "early_game"
+      ],
+      "slug": "collision_course",
+      "file": "05_good_early_game/collision_course.md"
+    },
+    {
+      "name": "Cloak of Stars",
+      "rarity": "common",
+      "type": "Skill",
+      "energy_cost": 0,
+      "star_cost": 1,
+      "description": "Gain 7 Block.",
+      "tier": "Good early game - pick 1 or 2 if there's no overstatted cards yet",
+      "tier_folder": "05_good_early_game",
+      "tags": [
+        "block",
+        "common",
+        "early_game",
+        "skill"
+      ],
+      "slug": "cloak_of_stars",
+      "file": "05_good_early_game/cloak_of_stars.md"
+    },
+    {
+      "name": "Refine Blade",
+      "rarity": "common",
+      "type": "Skill",
+      "energy_cost": 1,
+      "star_cost": null,
+      "description": "Forge 6. Next turn, gain 1 energy.",
+      "tier": "Good early game - pick 1 or 2 if there's no overstatted cards yet",
+      "tier_folder": "05_good_early_game",
+      "tags": [
+        "common",
+        "early_game",
+        "forge",
+        "skill"
+      ],
+      "slug": "refine_blade",
+      "file": "05_good_early_game/refine_blade.md"
+    },
+    {
+      "name": "Wrought in War",
+      "rarity": "common",
+      "type": "Attack",
+      "energy_cost": 1,
+      "star_cost": null,
+      "description": "Deal 7 damage. Forge 5.",
+      "tier": "Good early game - pick 1 or 2 if there's no overstatted cards yet",
+      "tier_folder": "05_good_early_game",
+      "tags": [
+        "attack",
+        "common",
+        "early_game",
+        "forge"
+      ],
+      "slug": "wrought_in_war",
+      "file": "05_good_early_game/wrought_in_war.md"
+    },
+    {
+      "name": "Orbit",
+      "rarity": "uncommon",
+      "type": "Power",
+      "energy_cost": 2,
+      "star_cost": null,
+      "description": "Every 4 energy you spend, gain 1 vigor.",
+      "tier": "Strong powers but a bit harder to carry early",
+      "tier_folder": "06_strong_powers_but_harder_to_carry_early",
+      "tags": [
+        "power",
+        "uncommon"
+      ],
+      "slug": "orbit",
+      "file": "06_strong_powers_but_harder_to_carry_early/orbit.md"
+    },
+    {
+      "name": "Royalties",
+      "rarity": "rare",
+      "type": "Power",
+      "energy_cost": 1,
+      "star_cost": null,
+      "description": "At the end of combat, gain 30 Gold.",
+      "tier": "Strong powers but a bit harder to carry early",
+      "tier_folder": "06_strong_powers_but_harder_to_carry_early",
+      "tags": [
+        "power",
+        "rare"
+      ],
+      "slug": "royalties",
+      "file": "06_strong_powers_but_harder_to_carry_early/royalties.md"
+    },
+    {
+      "name": "Celestial Might",
+      "rarity": "common",
+      "type": "Attack",
+      "energy_cost": 2,
+      "star_cost": null,
+      "description": "Deal 6 damage 3 times.",
+      "tier": "Mediocre - preferably skip but you have to add something to the base deck at some point",
+      "tier_folder": "07_mediocre",
+      "tags": [
+        "attack",
+        "common"
+      ],
+      "slug": "celestial_might",
+      "file": "07_mediocre/celestial_might.md"
+    },
+    {
+      "name": "Crescent Spear",
+      "rarity": "common",
+      "type": "Attack",
+      "energy_cost": 1,
+      "star_cost": 1,
+      "description": "Deal 6 damage. Deals 2 additional damage for ALL your cards that have a star cost.",
+      "tier": "Mediocre - preferably skip but you have to add something to the base deck at some point",
+      "tier_folder": "07_mediocre",
+      "tags": [
+        "attack",
+        "common"
+      ],
+      "slug": "crescent_spear",
+      "file": "07_mediocre/crescent_spear.md"
+    },
+    {
+      "name": "Cosmic Indifference",
+      "rarity": "uncommon",
+      "type": "Skill",
+      "energy_cost": 1,
+      "star_cost": null,
+      "description": "Gain 6 Block. Put a card from your Discard Pile on top of your Draw Pile.",
+      "tier": "Mediocre - preferably skip but you have to add something to the base deck at some point",
+      "tier_folder": "07_mediocre",
+      "tags": [
+        "block",
+        "draw",
+        "skill",
+        "uncommon"
+      ],
+      "slug": "cosmic_indifference",
+      "file": "07_mediocre/cosmic_indifference.md"
+    },
+    {
+      "name": "Glitterstream",
+      "rarity": "common",
+      "type": "Skill",
+      "energy_cost": 2,
+      "star_cost": null,
+      "description": "Gain 11 Block. Next turn, gain 4 Block.",
+      "tier": "Mediocre - preferably skip but you have to add something to the base deck at some point",
+      "tier_folder": "07_mediocre",
+      "tags": [
+        "block",
+        "common",
+        "skill"
+      ],
+      "slug": "glitterstream",
+      "file": "07_mediocre/glitterstream.md"
+    },
+    {
+      "name": "Hegemony",
+      "rarity": "uncommon",
+      "type": "Attack",
+      "energy_cost": 2,
+      "star_cost": null,
+      "description": "Deal 15 damage. Next turn, gain 2 energy.",
+      "tier": "Mediocre - preferably skip but you have to add something to the base deck at some point",
+      "tier_folder": "07_mediocre",
+      "tags": [
+        "attack",
+        "uncommon"
+      ],
+      "slug": "hegemony",
+      "file": "07_mediocre/hegemony.md"
+    },
+    {
+      "name": "Manifest Authority",
+      "rarity": "uncommon",
+      "type": "Skill",
+      "energy_cost": 1,
+      "star_cost": null,
+      "description": "Gain 7 Block. Add 1 random Colorless card into your Hand.",
+      "tier": "Mediocre - preferably skip but you have to add something to the base deck at some point",
+      "tier_folder": "07_mediocre",
+      "tags": [
+        "block",
+        "card_generation",
+        "colorless",
+        "skill",
+        "uncommon"
+      ],
+      "slug": "manifest_authority",
+      "file": "07_mediocre/manifest_authority.md"
+    },
+    {
+      "name": "Patter",
+      "rarity": "common",
+      "type": "Skill",
+      "energy_cost": 1,
+      "star_cost": null,
+      "description": "Gain 8 Block. Gain 2 Vigor.",
+      "tier": "Mediocre - preferably skip but you have to add something to the base deck at some point",
+      "tier_folder": "07_mediocre",
+      "tags": [
+        "block",
+        "common",
+        "skill"
+      ],
+      "slug": "patter",
+      "file": "07_mediocre/patter.md"
+    },
+    {
+      "name": "Crush Under",
+      "rarity": "common",
+      "type": "Attack",
+      "energy_cost": 1,
+      "star_cost": null,
+      "description": "Deal 7 damage to ALL enemies. ALL enemies lose 1 Strength this turn.",
+      "tier": "Mediocre - preferably skip but you have to add something to the base deck at some point",
+      "tier_folder": "07_mediocre",
+      "tags": [
+        "aoe",
+        "attack",
+        "common",
+        "strength"
+      ],
+      "slug": "crush_under",
+      "file": "07_mediocre/crush_under.md"
+    },
+    {
+      "name": "Knockout Blow",
+      "rarity": "uncommon",
+      "type": "Attack",
+      "energy_cost": 3,
+      "star_cost": null,
+      "description": "Deal 30 damage. If this kills an enemy, gain 5 stars.",
+      "tier": "Mediocre - preferably skip but you have to add something to the base deck at some point",
+      "tier_folder": "07_mediocre",
+      "tags": [
+        "attack",
+        "uncommon"
+      ],
+      "slug": "knockout_blow",
+      "file": "07_mediocre/knockout_blow.md"
+    },
+    {
+      "name": "Arsenal",
+      "rarity": "rare",
+      "type": "Power",
+      "energy_cost": 1,
+      "star_cost": null,
+      "description": "Whenever you play a Colorless card, gain 1 Strength.",
+      "tier": "Good boss damage",
+      "tier_folder": "08_good_boss_damage",
+      "tags": [
+        "boss_damage",
+        "colorless",
+        "power",
+        "rare",
+        "strength"
+      ],
+      "slug": "arsenal",
+      "file": "08_good_boss_damage/arsenal.md"
+    },
+    {
+      "name": "Kingly Kick",
+      "rarity": "uncommon",
+      "type": "Attack",
+      "energy_cost": 4,
+      "star_cost": null,
+      "description": "Deal 24 damage. Whenever you draw this card, reduce its cost by 1.",
+      "tier": "Good boss damage",
+      "tier_folder": "08_good_boss_damage",
+      "tags": [
+        "attack",
+        "boss_damage",
+        "draw",
+        "uncommon"
+      ],
+      "slug": "kingly_kick",
+      "file": "08_good_boss_damage/kingly_kick.md"
+    },
+    {
+      "name": "Supermassive",
+      "rarity": "uncommon",
+      "type": "Attack",
+      "energy_cost": 1,
+      "star_cost": null,
+      "description": "Deal 5 damage. Deals 3 additional damage for each card you created this combat.",
+      "tier": "Good boss damage",
+      "tier_folder": "08_good_boss_damage",
+      "tags": [
+        "attack",
+        "boss_damage",
+        "card_generation",
+        "uncommon"
+      ],
+      "slug": "supermassive",
+      "file": "08_good_boss_damage/supermassive.md"
+    },
+    {
+      "name": "Beat into Shape",
+      "rarity": "rare",
+      "type": "Attack",
+      "energy_cost": 1,
+      "star_cost": null,
+      "description": "Deal 5 damage. Forge 5. Forges an additional 5 for every other time you have hit the enemy this turn.",
+      "tier": "Desperate boss damage",
+      "tier_folder": "09_desperate_boss_damage",
+      "tags": [
+        "attack",
+        "boss_damage",
+        "forge",
+        "rare"
+      ],
+      "slug": "beat_into_shape",
+      "file": "09_desperate_boss_damage/beat_into_shape.md"
+    },
+    {
+      "name": "Devastate",
+      "rarity": "uncommon",
+      "type": "Attack",
+      "energy_cost": 1,
+      "star_cost": 4,
+      "description": "Deal 30 damage.",
+      "tier": "Desperate boss damage",
+      "tier_folder": "09_desperate_boss_damage",
+      "tags": [
+        "attack",
+        "boss_damage",
+        "uncommon"
+      ],
+      "slug": "devastate",
+      "file": "09_desperate_boss_damage/devastate.md"
+    },
+    {
+      "name": "Kingly Punch",
+      "rarity": "uncommon",
+      "type": "Attack",
+      "energy_cost": 1,
+      "star_cost": null,
+      "description": "Deal 8 damage. Whenever you draw this card, increase its damage by 3 this combat.",
+      "tier": "Desperate boss damage",
+      "tier_folder": "09_desperate_boss_damage",
+      "tags": [
+        "attack",
+        "boss_damage",
+        "draw",
+        "uncommon"
+      ],
+      "slug": "kingly_punch",
+      "file": "09_desperate_boss_damage/kingly_punch.md"
+    },
+    {
+      "name": "Furnace",
+      "rarity": "uncommon",
+      "type": "Power",
+      "energy_cost": 1,
+      "star_cost": null,
+      "description": "At the start of your turn, Forge 4.",
+      "tier": "Desperate boss damage",
+      "tier_folder": "09_desperate_boss_damage",
+      "tags": [
+        "boss_damage",
+        "forge",
+        "power",
+        "uncommon"
+      ],
+      "slug": "furnace",
+      "file": "09_desperate_boss_damage/furnace.md"
+    },
+    {
+      "name": "Sword Sage",
+      "rarity": "rare",
+      "type": "Power",
+      "energy_cost": 2,
+      "star_cost": null,
+      "description": "Increase the cost of Sovereign Blade by 1. Sovereign Blade now hits an additional time.",
+      "tier": "Desperate boss damage",
+      "tier_folder": "09_desperate_boss_damage",
+      "tags": [
+        "boss_damage",
+        "power",
+        "rare",
+        "sovereign_blade"
+      ],
+      "slug": "sword_sage",
+      "file": "09_desperate_boss_damage/sword_sage.md"
+    },
+    {
+      "name": "The Smith",
+      "rarity": "rare",
+      "type": "Skill",
+      "energy_cost": 1,
+      "star_cost": 4,
+      "description": "Forge 30.",
+      "tier": "Desperate boss damage",
+      "tier_folder": "09_desperate_boss_damage",
+      "tags": [
+        "boss_damage",
+        "forge",
+        "rare",
+        "skill"
+      ],
+      "slug": "the_smith",
+      "file": "09_desperate_boss_damage/the_smith.md"
+    },
+    {
+      "name": "Black Hole",
+      "rarity": "uncommon",
+      "type": "Power",
+      "energy_cost": 1,
+      "star_cost": null,
+      "description": "Whenever you spend or gain a star, deal 3 damage to ALL enemies.",
+      "tier": "Some niche uses",
+      "tier_folder": "10_some_niche_uses",
+      "tags": [
+        "aoe",
+        "power",
+        "uncommon"
+      ],
+      "slug": "black_hole",
+      "file": "10_some_niche_uses/black_hole.md"
+    },
+    {
+      "name": "Heirloom Hammer",
+      "rarity": "rare",
+      "type": "Attack",
+      "energy_cost": 2,
+      "star_cost": null,
+      "description": "Deal 17 damage. Choose a Colorless card in your Hand. Add a copy of that card into your Hand.",
+      "tier": "Some niche uses",
+      "tier_folder": "10_some_niche_uses",
+      "tags": [
+        "attack",
+        "card_generation",
+        "colorless",
+        "rare"
+      ],
+      "slug": "heirloom_hammer",
+      "file": "10_some_niche_uses/heirloom_hammer.md"
+    },
+    {
+      "name": "Seeking Edge",
+      "rarity": "rare",
+      "type": "Power",
+      "energy_cost": 1,
+      "star_cost": null,
+      "description": "Forge 7. Sovereign Blade now deals damage to ALL enemies.",
+      "tier": "Some niche uses",
+      "tier_folder": "10_some_niche_uses",
+      "tags": [
+        "aoe",
+        "forge",
+        "power",
+        "rare",
+        "sovereign_blade"
+      ],
+      "slug": "seeking_edge",
+      "file": "10_some_niche_uses/seeking_edge.md"
+    },
+    {
+      "name": "Comet",
+      "rarity": "rare",
+      "type": "Attack",
+      "energy_cost": 0,
+      "star_cost": 5,
+      "description": "Deal 33 damage. Apply 3 Weak. Apply 3 Vulnerable.",
+      "tier": "Some niche uses",
+      "tier_folder": "10_some_niche_uses",
+      "tags": [
+        "attack",
+        "debuff",
+        "rare"
+      ],
+      "slug": "comet",
+      "file": "10_some_niche_uses/comet.md"
+    },
+    {
+      "name": "Foregone Conclusion",
+      "rarity": "uncommon",
+      "type": "Skill",
+      "energy_cost": 1,
+      "star_cost": null,
+      "description": "Next turn, put 2 cards from your Draw Pile into your Hand.",
+      "tier": "Some niche uses",
+      "tier_folder": "10_some_niche_uses",
+      "tags": [
+        "draw",
+        "skill",
+        "uncommon"
+      ],
+      "slug": "foregone_conclusion",
+      "file": "10_some_niche_uses/foregone_conclusion.md"
+    },
+    {
+      "name": "Glimmer",
+      "rarity": "uncommon",
+      "type": "Skill",
+      "energy_cost": 1,
+      "star_cost": null,
+      "description": "Draw 3 cards. Put 1 card from your Hand on top of your Draw Pile.",
+      "tier": "Some niche uses",
+      "tier_folder": "10_some_niche_uses",
+      "tags": [
+        "draw",
+        "skill",
+        "uncommon"
+      ],
+      "slug": "glimmer",
+      "file": "10_some_niche_uses/glimmer.md"
+    },
+    {
+      "name": "Heavenly Drill",
+      "rarity": "rare",
+      "type": "Attack",
+      "energy_cost": "X",
+      "star_cost": null,
+      "description": "Deal 8 damage X times. Double X if it is 4 or more.",
+      "tier": "Some niche uses",
+      "tier_folder": "10_some_niche_uses",
+      "tags": [
+        "attack",
+        "rare"
+      ],
+      "slug": "heavenly_drill",
+      "file": "10_some_niche_uses/heavenly_drill.md"
+    },
+    {
+      "name": "Lunar Blast",
+      "rarity": "uncommon",
+      "type": "Attack",
+      "energy_cost": 0,
+      "star_cost": null,
+      "description": "Deal 4 damage for each Skill already played this turn.",
+      "tier": "Some niche uses",
+      "tier_folder": "10_some_niche_uses",
+      "tags": [
+        "attack",
+        "uncommon"
+      ],
+      "slug": "lunar_blast",
+      "file": "10_some_niche_uses/lunar_blast.md"
+    },
+    {
+      "name": "Make It So",
+      "rarity": "rare",
+      "type": "Attack",
+      "energy_cost": 0,
+      "star_cost": null,
+      "description": "Deal 6 damage. Every 3 Skills you play in a turn, put this into your Hand.",
+      "tier": "Some niche uses",
+      "tier_folder": "10_some_niche_uses",
+      "tags": [
+        "attack",
+        "rare"
+      ],
+      "slug": "make_it_so",
+      "file": "10_some_niche_uses/make_it_so.md"
+    },
+    {
+      "name": "Pale Blue Dot",
+      "rarity": "uncommon",
+      "type": "Power",
+      "energy_cost": 1,
+      "star_cost": null,
+      "description": "If you play 5 or more cards in a turn, draw 1 card at the start of your next turn.",
+      "tier": "Some niche uses",
+      "tier_folder": "10_some_niche_uses",
+      "tags": [
+        "draw",
+        "power",
+        "uncommon"
+      ],
+      "slug": "pale_blue_dot",
+      "file": "10_some_niche_uses/pale_blue_dot.md"
+    },
+    {
+      "name": "Parry",
+      "rarity": "uncommon",
+      "type": "Power",
+      "energy_cost": 1,
+      "star_cost": null,
+      "description": "Whenever you play Sovereign Blade, gain 6 Block.",
+      "tier": "Some niche uses",
+      "tier_folder": "10_some_niche_uses",
+      "tags": [
+        "block",
+        "power",
+        "sovereign_blade",
+        "uncommon"
+      ],
+      "slug": "parry",
+      "file": "10_some_niche_uses/parry.md"
+    },
+    {
+      "name": "Hidden Cache",
+      "rarity": "common",
+      "type": "Skill",
+      "energy_cost": 1,
+      "star_cost": null,
+      "description": "Gain 1 star. Next turn, gain 3 stars.",
+      "tier": "Some niche uses",
+      "tier_folder": "10_some_niche_uses",
+      "tags": [
+        "common",
+        "skill",
+        "star_gain"
+      ],
+      "slug": "hidden_cache",
+      "file": "10_some_niche_uses/hidden_cache.md"
+    },
+    {
+      "name": "Genesis",
+      "rarity": "rare",
+      "type": "Power",
+      "energy_cost": 2,
+      "star_cost": null,
+      "description": "At the start of your turn, gain 2 stars.",
+      "tier": "Some niche uses",
+      "tier_folder": "10_some_niche_uses",
+      "tags": [
+        "power",
+        "rare",
+        "star_gain"
+      ],
+      "slug": "genesis",
+      "file": "10_some_niche_uses/genesis.md"
+    },
+    {
+      "name": "Alignment",
+      "rarity": "uncommon",
+      "type": "Skill",
+      "energy_cost": 0,
+      "star_cost": 2,
+      "description": "Gain 2 energy.",
+      "tier": "Some niche uses",
+      "tier_folder": "10_some_niche_uses",
+      "tags": [
+        "skill",
+        "uncommon"
+      ],
+      "slug": "alignment",
+      "file": "10_some_niche_uses/alignment.md"
+    },
+    {
+      "name": "BEGONE!",
+      "rarity": "common",
+      "type": "Attack",
+      "energy_cost": 1,
+      "star_cost": null,
+      "description": "Deal 4 damage. Choose a card in your Hand to Transform into Minion Dive Bomb.",
+      "tier": "Some niche uses",
+      "tier_folder": "10_some_niche_uses",
+      "tags": [
+        "attack",
+        "common",
+        "transform"
+      ],
+      "slug": "begone",
+      "file": "10_some_niche_uses/begone.md"
+    },
+    {
+      "name": "Stardust",
+      "rarity": "uncommon",
+      "type": "Attack",
+      "energy_cost": 0,
+      "star_cost": "X",
+      "description": "Deal 5 damage to a random enemy X times.",
+      "tier": "Some niche uses",
+      "tier_folder": "10_some_niche_uses",
+      "tags": [
+        "attack",
+        "uncommon"
+      ],
+      "slug": "stardust",
+      "file": "10_some_niche_uses/stardust.md"
+    },
+    {
+      "name": "Summon Forth",
+      "rarity": "uncommon",
+      "type": "Skill",
+      "energy_cost": 1,
+      "star_cost": null,
+      "description": "Forge 8. Put Sovereign Blade into your Hand from anywhere.",
+      "tier": "Some niche uses",
+      "tier_folder": "10_some_niche_uses",
+      "tags": [
+        "forge",
+        "skill",
+        "sovereign_blade",
+        "uncommon"
+      ],
+      "slug": "summon_forth",
+      "file": "10_some_niche_uses/summon_forth.md"
+    },
+    {
+      "name": "Decisions, Decisions",
+      "rarity": "rare",
+      "type": "Skill",
+      "energy_cost": 0,
+      "star_cost": 6,
+      "description": "Draw 3 cards. Choose a Skill in your Hand and play it 3 times. Exhaust.",
+      "tier": "Some niche uses",
+      "tier_folder": "10_some_niche_uses",
+      "tags": [
+        "draw",
+        "rare",
+        "skill"
+      ],
+      "slug": "decisions_decisions",
+      "file": "10_some_niche_uses/decisions_decisions.md"
+    },
+    {
+      "name": "Conqueror",
+      "rarity": "uncommon",
+      "type": "Skill",
+      "energy_cost": 1,
+      "star_cost": null,
+      "description": "Forge 3. Sovereign Blade deals double damage to the enemy this turn.",
+      "tier": "Skip in most cases",
+      "tier_folder": "11_skip_in_most_cases",
+      "tags": [
+        "forge",
+        "skill",
+        "sovereign_blade",
+        "uncommon"
+      ],
+      "slug": "conqueror",
+      "file": "11_skip_in_most_cases/conqueror.md"
+    },
+    {
+      "name": "Neutron Aegis",
+      "rarity": "rare",
+      "type": "Power",
+      "energy_cost": 1,
+      "star_cost": 5,
+      "description": "Gain 8 Plating.",
+      "tier": "Skip in most cases",
+      "tier_folder": "11_skip_in_most_cases",
+      "tags": [
+        "power",
+        "rare"
+      ],
+      "slug": "neutron_aegis",
+      "file": "11_skip_in_most_cases/neutron_aegis.md"
+    },
+    {
+      "name": "Monarch's Gaze",
+      "rarity": "rare",
+      "type": "Power",
+      "energy_cost": 3,
+      "star_cost": null,
+      "description": "Whenever you attack an enemy, it loses 1 Strength this turn.",
+      "tier": "Skip in most cases",
+      "tier_folder": "11_skip_in_most_cases",
+      "tags": [
+        "power",
+        "rare",
+        "strength"
+      ],
+      "slug": "monarch_s_gaze",
+      "file": "11_skip_in_most_cases/monarch_s_gaze.md"
+    },
+    {
+      "name": "Terraforming",
+      "rarity": "uncommon",
+      "type": "Skill",
+      "energy_cost": 1,
+      "star_cost": null,
+      "description": "Gain 6 Vigor.",
+      "tier": "Skip in most cases",
+      "tier_folder": "11_skip_in_most_cases",
+      "tags": [
+        "skill",
+        "uncommon"
+      ],
+      "slug": "terraforming",
+      "file": "11_skip_in_most_cases/terraforming.md"
+    },
+    {
+      "name": "Shining Strike",
+      "rarity": "uncommon",
+      "type": "Attack",
+      "energy_cost": 1,
+      "star_cost": null,
+      "description": "Deal 8 damage. Gain 1 star. Put this card on top of your Draw Pile.",
+      "tier": "Skip in most cases",
+      "tier_folder": "11_skip_in_most_cases",
+      "tags": [
+        "attack",
+        "draw",
+        "star_gain",
+        "uncommon"
+      ],
+      "slug": "shining_strike",
+      "file": "11_skip_in_most_cases/shining_strike.md"
+    },
+    {
+      "name": "Solar Strike",
+      "rarity": "common",
+      "type": "Attack",
+      "energy_cost": 1,
+      "star_cost": null,
+      "description": "Deal 8 damage. Gain 1 star.",
+      "tier": "Skip in most cases",
+      "tier_folder": "11_skip_in_most_cases",
+      "tags": [
+        "attack",
+        "common",
+        "star_gain"
+      ],
+      "slug": "solar_strike",
+      "file": "11_skip_in_most_cases/solar_strike.md"
+    },
+    {
+      "name": "Resonance",
+      "rarity": "uncommon",
+      "type": "Skill",
+      "energy_cost": 1,
+      "star_cost": 3,
+      "description": "Gain 1 Strength. ALL enemies lose 1 Strength.",
+      "tier": "Skip in most cases",
+      "tier_folder": "11_skip_in_most_cases",
+      "tags": [
+        "aoe",
+        "skill",
+        "strength",
+        "uncommon"
+      ],
+      "slug": "resonance",
+      "file": "11_skip_in_most_cases/resonance.md"
+    },
+    {
+      "name": "Prophesize",
+      "rarity": "uncommon",
+      "type": "Skill",
+      "energy_cost": 2,
+      "star_cost": null,
+      "description": "Draw 6 cards.",
+      "tier": "Skip in most cases",
+      "tier_folder": "11_skip_in_most_cases",
+      "tags": [
+        "draw",
+        "skill",
+        "uncommon"
+      ],
+      "slug": "prophesize",
+      "file": "11_skip_in_most_cases/prophesize.md"
+    },
+    {
+      "name": "Guiding Star",
+      "rarity": "common",
+      "type": "Attack",
+      "energy_cost": 1,
+      "star_cost": 2,
+      "description": "Deal 12 damage. Next turn, draw 2 cards.",
+      "tier": "Skip in most cases",
+      "tier_folder": "11_skip_in_most_cases",
+      "tags": [
+        "attack",
+        "common",
+        "draw"
+      ],
+      "slug": "guiding_star",
+      "file": "11_skip_in_most_cases/guiding_star.md"
+    },
+    {
+      "name": "I Am Invincible",
+      "rarity": "rare",
+      "type": "Skill",
+      "energy_cost": 1,
+      "star_cost": null,
+      "description": "Gain 9 Block. At the end of your turn, if this is on top of your Draw Pile, play it.",
+      "tier": "Skip in most cases",
+      "tier_folder": "11_skip_in_most_cases",
+      "tags": [
+        "block",
+        "draw",
+        "rare",
+        "skill"
+      ],
+      "slug": "i_am_invincible",
+      "file": "11_skip_in_most_cases/i_am_invincible.md"
+    },
+    {
+      "name": "Monologue",
+      "rarity": "uncommon",
+      "type": "Skill",
+      "energy_cost": 0,
+      "star_cost": null,
+      "description": "Whenever you play a card this turn, gain 1 Strength this turn.",
+      "tier": "Skip in most cases",
+      "tier_folder": "11_skip_in_most_cases",
+      "tags": [
+        "skill",
+        "strength",
+        "uncommon"
+      ],
+      "slug": "monologue",
+      "file": "11_skip_in_most_cases/monologue.md"
+    },
+    {
+      "name": "Photon Cut",
+      "rarity": "common",
+      "type": "Attack",
+      "energy_cost": 1,
+      "star_cost": null,
+      "description": "Deal 10 damage. Draw 1 card. Put 1 card from your Hand on top of your Draw Pile.",
+      "tier": "Skip in most cases",
+      "tier_folder": "11_skip_in_most_cases",
+      "tags": [
+        "attack",
+        "common",
+        "draw"
+      ],
+      "slug": "photon_cut",
+      "file": "11_skip_in_most_cases/photon_cut.md"
+    },
+    {
+      "name": "Spoils of Battle",
+      "rarity": "common",
+      "type": "Skill",
+      "energy_cost": 1,
+      "star_cost": null,
+      "description": "Forge 10.",
+      "tier": "Skip in most cases",
+      "tier_folder": "11_skip_in_most_cases",
+      "tags": [
+        "common",
+        "forge",
+        "skill"
+      ],
+      "slug": "spoils_of_battle",
+      "file": "11_skip_in_most_cases/spoils_of_battle.md"
+    },
+    {
+      "name": "Seven Stars",
+      "rarity": "rare",
+      "type": "Attack",
+      "energy_cost": 2,
+      "star_cost": 7,
+      "description": "Deal 7 damage to ALL enemies 7 times.",
+      "tier": "Skip in most cases",
+      "tier_folder": "11_skip_in_most_cases",
+      "tags": [
+        "aoe",
+        "attack",
+        "rare"
+      ],
+      "slug": "seven_stars",
+      "file": "11_skip_in_most_cases/seven_stars.md"
+    }
+  ],
+  "cards_by_name": {
+    "Astral Pulse": {
+      "name": "Astral Pulse",
+      "rarity": "common",
+      "type": "Attack",
+      "energy_cost": 0,
+      "star_cost": 3,
+      "description": "Deal 14 damage to ALL enemies.",
+      "tier": "\"The cards\" - Completely overstatted",
+      "tier_folder": "01_the_cards_completely_overstatted",
+      "tags": [
+        "aoe",
+        "attack",
+        "common"
+      ],
+      "slug": "astral_pulse",
+      "file": "01_the_cards_completely_overstatted/astral_pulse.md"
+    },
+    "Big Bang": {
+      "name": "Big Bang",
+      "rarity": "rare",
+      "type": "Skill",
+      "energy_cost": 0,
+      "star_cost": null,
+      "description": "Draw 1 card. Gain 1 energy. Gain 1 vigor. Forge 5. Exhaust.",
+      "tier": "\"The cards\" - Completely overstatted",
+      "tier_folder": "01_the_cards_completely_overstatted",
+      "tags": [
+        "draw",
+        "forge",
+        "rare",
+        "skill"
+      ],
+      "slug": "big_bang",
+      "file": "01_the_cards_completely_overstatted/big_bang.md"
+    },
+    "Reflect": {
+      "name": "Reflect",
+      "rarity": "uncommon",
+      "type": "Skill",
+      "energy_cost": 1,
+      "star_cost": 3,
+      "description": "Gain 17 Block. Blocked attack damage is reflected to your attacker this turn.",
+      "tier": "\"The cards\" - Completely overstatted",
+      "tier_folder": "01_the_cards_completely_overstatted",
+      "tags": [
+        "block",
+        "skill",
+        "uncommon"
+      ],
+      "slug": "reflect",
+      "file": "01_the_cards_completely_overstatted/reflect.md"
+    },
+    "Bulwark": {
+      "name": "Bulwark",
+      "rarity": "uncommon",
+      "type": "Skill",
+      "energy_cost": 2,
+      "star_cost": null,
+      "description": "Gain 13 Block. Forge 10.",
+      "tier": "\"The cards\" - Completely overstatted",
+      "tier_folder": "01_the_cards_completely_overstatted",
+      "tags": [
+        "block",
+        "forge",
+        "skill",
+        "uncommon"
+      ],
+      "slug": "bulwark",
+      "file": "01_the_cards_completely_overstatted/bulwark.md"
+    },
+    "Crash Landing": {
+      "name": "Crash Landing",
+      "rarity": "rare",
+      "type": "Attack",
+      "energy_cost": 1,
+      "star_cost": null,
+      "description": "Deal 21 damage to ALL enemies. Fill your Hand with Debris.",
+      "tier": "\"The cards\" - Completely overstatted",
+      "tier_folder": "01_the_cards_completely_overstatted",
+      "tags": [
+        "aoe",
+        "attack",
+        "rare"
+      ],
+      "slug": "crash_landing",
+      "file": "01_the_cards_completely_overstatted/crash_landing.md"
+    },
+    "GUARDS!!!": {
+      "name": "GUARDS!!!",
+      "rarity": "rare",
+      "type": "Skill",
+      "energy_cost": 2,
+      "star_cost": null,
+      "description": "Transform any number of cards in your Hand into Minion Sacrifice. Exhaust.",
+      "tier": "\"The cards\" - Completely overstatted",
+      "tier_folder": "01_the_cards_completely_overstatted",
+      "tags": [
+        "rare",
+        "skill",
+        "transform"
+      ],
+      "slug": "guards",
+      "file": "01_the_cards_completely_overstatted/guards.md"
+    },
+    "Meteor Shower": {
+      "name": "Meteor Shower",
+      "rarity": "ancient",
+      "type": "Attack",
+      "energy_cost": 0,
+      "star_cost": 2,
+      "description": "Deal 14 damage to ALL enemies. Apply 2 Weak and 2 Vulnerable to ALL enemies.",
+      "tier": "\"The cards\" - Completely overstatted",
+      "tier_folder": "01_the_cards_completely_overstatted",
+      "tags": [
+        "ancient",
+        "aoe",
+        "attack",
+        "debuff"
+      ],
+      "slug": "meteor_shower",
+      "file": "01_the_cards_completely_overstatted/meteor_shower.md"
+    },
+    "Child of the Stars": {
+      "name": "Child of the Stars",
+      "rarity": "uncommon",
+      "type": "Power",
+      "energy_cost": 1,
+      "star_cost": null,
+      "description": "Whenever you spend stars, gain 2 Block for each star spent.",
+      "tier": "Broken block engine",
+      "tier_folder": "02_broken_block_engine",
+      "tags": [
+        "block",
+        "block_engine",
+        "power",
+        "uncommon"
+      ],
+      "slug": "child_of_the_stars",
+      "file": "02_broken_block_engine/child_of_the_stars.md"
+    },
+    "Pillar of Creation": {
+      "name": "Pillar of Creation",
+      "rarity": "uncommon",
+      "type": "Power",
+      "energy_cost": 1,
+      "star_cost": null,
+      "description": "Whenever you create a card, gain 3 Block.",
+      "tier": "Broken block engine",
+      "tier_folder": "02_broken_block_engine",
+      "tags": [
+        "block",
+        "block_engine",
+        "card_generation",
+        "power",
+        "uncommon"
+      ],
+      "slug": "pillar_of_creation",
+      "file": "02_broken_block_engine/pillar_of_creation.md"
+    },
+    "Spectrum Shift": {
+      "name": "Spectrum Shift",
+      "rarity": "uncommon",
+      "type": "Power",
+      "energy_cost": 2,
+      "star_cost": null,
+      "description": "At the start of your turn, add 1 random Colorless card into your Hand.",
+      "tier": "Very strong powers - worth picking even early",
+      "tier_folder": "03_very_strong_powers_worth_picking_even_early",
+      "tags": [
+        "card_generation",
+        "colorless",
+        "power",
+        "uncommon"
+      ],
+      "slug": "spectrum_shift",
+      "file": "03_very_strong_powers_worth_picking_even_early/spectrum_shift.md"
+    },
+    "Void Form": {
+      "name": "Void Form",
+      "rarity": "rare",
+      "type": "Power",
+      "energy_cost": 3,
+      "star_cost": null,
+      "description": "End your turn. The first 2 cards you play each turn are free to play.",
+      "tier": "Very strong powers - worth picking even early",
+      "tier_folder": "03_very_strong_powers_worth_picking_even_early",
+      "tags": [
+        "power",
+        "rare"
+      ],
+      "slug": "void_form",
+      "file": "03_very_strong_powers_worth_picking_even_early/void_form.md"
+    },
+    "Tyranny": {
+      "name": "Tyranny",
+      "rarity": "rare",
+      "type": "Power",
+      "energy_cost": 1,
+      "star_cost": null,
+      "description": "At the start of your turn, draw 1 card and Exhaust 1 card from your Hand.",
+      "tier": "Very strong powers - worth picking even early",
+      "tier_folder": "03_very_strong_powers_worth_picking_even_early",
+      "tags": [
+        "draw",
+        "power",
+        "rare"
+      ],
+      "slug": "tyranny",
+      "file": "03_very_strong_powers_worth_picking_even_early/tyranny.md"
+    },
+    "Convergence": {
+      "name": "Convergence",
+      "rarity": "uncommon",
+      "type": "Skill",
+      "energy_cost": 1,
+      "star_cost": null,
+      "description": "Next turn, gain 1 energy and 1 star. Retain your Hand this turn.",
+      "tier": "Generally good (Gamble is only good upgraded)",
+      "tier_folder": "04_generally_good",
+      "tags": [
+        "retain",
+        "skill",
+        "uncommon"
+      ],
+      "slug": "convergence",
+      "file": "04_generally_good/convergence.md"
+    },
+    "CHARGE!!": {
+      "name": "CHARGE!!",
+      "rarity": "uncommon",
+      "type": "Skill",
+      "energy_cost": 1,
+      "star_cost": null,
+      "description": "Choose 2 cards in your Draw Pile to Transform into Minion Strikes.",
+      "tier": "Generally good (Gamble is only good upgraded)",
+      "tier_folder": "04_generally_good",
+      "tags": [
+        "draw",
+        "skill",
+        "transform",
+        "uncommon"
+      ],
+      "slug": "charge",
+      "file": "04_generally_good/charge.md"
+    },
+    "Bundle of Joy": {
+      "name": "Bundle of Joy",
+      "rarity": "rare",
+      "type": "Skill",
+      "energy_cost": 2,
+      "star_cost": null,
+      "description": "Add 3 random Colorless cards into your Hand. Exhaust.",
+      "tier": "Generally good (Gamble is only good upgraded)",
+      "tier_folder": "04_generally_good",
+      "tags": [
+        "card_generation",
+        "colorless",
+        "rare",
+        "skill"
+      ],
+      "slug": "bundle_of_joy",
+      "file": "04_generally_good/bundle_of_joy.md"
+    },
+    "Dying Star": {
+      "name": "Dying Star",
+      "rarity": "uncommon",
+      "type": "Attack",
+      "energy_cost": 1,
+      "star_cost": 3,
+      "description": "Ethereal. Deal 9 damage to ALL enemies. ALL enemies lose 9 Strength this turn.",
+      "tier": "Generally good (Gamble is only good upgraded)",
+      "tier_folder": "04_generally_good",
+      "tags": [
+        "aoe",
+        "attack",
+        "strength",
+        "uncommon"
+      ],
+      "slug": "dying_star",
+      "file": "04_generally_good/dying_star.md"
+    },
+    "Gamma Blast": {
+      "name": "Gamma Blast",
+      "rarity": "uncommon",
+      "type": "Attack",
+      "energy_cost": 0,
+      "star_cost": 3,
+      "description": "Deal 13 damage. Apply 2 Weak. Apply 2 Vulnerable.",
+      "tier": "Generally good (Gamble is only good upgraded)",
+      "tier_folder": "04_generally_good",
+      "tags": [
+        "attack",
+        "debuff",
+        "uncommon"
+      ],
+      "slug": "gamma_blast",
+      "file": "04_generally_good/gamma_blast.md"
+    },
+    "Gather Light": {
+      "name": "Gather Light",
+      "rarity": "common",
+      "type": "Skill",
+      "energy_cost": 1,
+      "star_cost": null,
+      "description": "Gain 7 Block. Gain 1 star.",
+      "tier": "Generally good (Gamble is only good upgraded)",
+      "tier_folder": "04_generally_good",
+      "tags": [
+        "block",
+        "common",
+        "skill",
+        "star_gain"
+      ],
+      "slug": "gather_light",
+      "file": "04_generally_good/gather_light.md"
+    },
+    "Glow": {
+      "name": "Glow",
+      "rarity": "common",
+      "type": "Skill",
+      "energy_cost": 1,
+      "star_cost": null,
+      "description": "Gain 1 star. Draw 2 cards.",
+      "tier": "Generally good (Gamble is only good upgraded)",
+      "tier_folder": "04_generally_good",
+      "tags": [
+        "common",
+        "draw",
+        "skill",
+        "star_gain"
+      ],
+      "slug": "glow",
+      "file": "04_generally_good/glow.md"
+    },
+    "Know Thy Place": {
+      "name": "Know Thy Place",
+      "rarity": "common",
+      "type": "Skill",
+      "energy_cost": 0,
+      "star_cost": null,
+      "description": "Apply 1 Weak. Apply 1 Vulnerable. Exhaust.",
+      "tier": "Generally good (Gamble is only good upgraded)",
+      "tier_folder": "04_generally_good",
+      "tags": [
+        "common",
+        "debuff",
+        "skill"
+      ],
+      "slug": "know_thy_place",
+      "file": "04_generally_good/know_thy_place.md"
+    },
+    "Particle Wall": {
+      "name": "Particle Wall",
+      "rarity": "uncommon",
+      "type": "Skill",
+      "energy_cost": 0,
+      "star_cost": 2,
+      "description": "Gain 9 Block. Return this card to your Hand.",
+      "tier": "Generally good (Gamble is only good upgraded)",
+      "tier_folder": "04_generally_good",
+      "tags": [
+        "block",
+        "skill",
+        "uncommon"
+      ],
+      "slug": "particle_wall",
+      "file": "04_generally_good/particle_wall.md"
+    },
+    "Quasar": {
+      "name": "Quasar",
+      "rarity": "uncommon",
+      "type": "Skill",
+      "energy_cost": 0,
+      "star_cost": 2,
+      "description": "Choose 1 of 3 random Colorless cards to add into your Hand.",
+      "tier": "Generally good (Gamble is only good upgraded)",
+      "tier_folder": "04_generally_good",
+      "tags": [
+        "card_generation",
+        "colorless",
+        "skill",
+        "uncommon"
+      ],
+      "slug": "quasar",
+      "file": "04_generally_good/quasar.md"
+    },
+    "Radiate": {
+      "name": "Radiate",
+      "rarity": "uncommon",
+      "type": "Attack",
+      "energy_cost": 0,
+      "star_cost": null,
+      "description": "Deal 3 damage to ALL enemies for each star gained this turn.",
+      "tier": "Generally good (Gamble is only good upgraded)",
+      "tier_folder": "04_generally_good",
+      "tags": [
+        "aoe",
+        "attack",
+        "uncommon"
+      ],
+      "slug": "radiate",
+      "file": "04_generally_good/radiate.md"
+    },
+    "Bombardment": {
+      "name": "Bombardment",
+      "rarity": "rare",
+      "type": "Attack",
+      "energy_cost": 3,
+      "star_cost": null,
+      "description": "Deal 18 damage. At the start of your turn, play this from the Exhaust Pile. Exhaust.",
+      "tier": "Generally good (Gamble is only good upgraded)",
+      "tier_folder": "04_generally_good",
+      "tags": [
+        "attack",
+        "rare"
+      ],
+      "slug": "bombardment",
+      "file": "04_generally_good/bombardment.md"
+    },
+    "The Sealed Throne": {
+      "name": "The Sealed Throne",
+      "rarity": "ancient",
+      "type": "Power",
+      "energy_cost": 1,
+      "star_cost": 3,
+      "description": "Whenever you play a card, gain 1 star.",
+      "tier": "Generally good (Gamble is only good upgraded)",
+      "tier_folder": "04_generally_good",
+      "tags": [
+        "ancient",
+        "power",
+        "star_gain"
+      ],
+      "slug": "the_sealed_throne",
+      "file": "04_generally_good/the_sealed_throne.md"
+    },
+    "Royal Gamble": {
+      "name": "Royal Gamble",
+      "rarity": "uncommon",
+      "type": "Skill",
+      "energy_cost": 0,
+      "star_cost": 5,
+      "description": "Gain 9 stars. Exhaust.",
+      "tier": "Generally good (Gamble is only good upgraded)",
+      "tier_folder": "04_generally_good",
+      "tags": [
+        "skill",
+        "star_gain",
+        "uncommon"
+      ],
+      "slug": "royal_gamble",
+      "file": "04_generally_good/royal_gamble.md"
+    },
+    "Collision Course": {
+      "name": "Collision Course",
+      "rarity": "common",
+      "type": "Attack",
+      "energy_cost": 0,
+      "star_cost": null,
+      "description": "Deal 9 damage. Add a Debris into your Hand.",
+      "tier": "Good early game - pick 1 or 2 if there's no overstatted cards yet",
+      "tier_folder": "05_good_early_game",
+      "tags": [
+        "attack",
+        "card_generation",
+        "common",
+        "early_game"
+      ],
+      "slug": "collision_course",
+      "file": "05_good_early_game/collision_course.md"
+    },
+    "Cloak of Stars": {
+      "name": "Cloak of Stars",
+      "rarity": "common",
+      "type": "Skill",
+      "energy_cost": 0,
+      "star_cost": 1,
+      "description": "Gain 7 Block.",
+      "tier": "Good early game - pick 1 or 2 if there's no overstatted cards yet",
+      "tier_folder": "05_good_early_game",
+      "tags": [
+        "block",
+        "common",
+        "early_game",
+        "skill"
+      ],
+      "slug": "cloak_of_stars",
+      "file": "05_good_early_game/cloak_of_stars.md"
+    },
+    "Refine Blade": {
+      "name": "Refine Blade",
+      "rarity": "common",
+      "type": "Skill",
+      "energy_cost": 1,
+      "star_cost": null,
+      "description": "Forge 6. Next turn, gain 1 energy.",
+      "tier": "Good early game - pick 1 or 2 if there's no overstatted cards yet",
+      "tier_folder": "05_good_early_game",
+      "tags": [
+        "common",
+        "early_game",
+        "forge",
+        "skill"
+      ],
+      "slug": "refine_blade",
+      "file": "05_good_early_game/refine_blade.md"
+    },
+    "Wrought in War": {
+      "name": "Wrought in War",
+      "rarity": "common",
+      "type": "Attack",
+      "energy_cost": 1,
+      "star_cost": null,
+      "description": "Deal 7 damage. Forge 5.",
+      "tier": "Good early game - pick 1 or 2 if there's no overstatted cards yet",
+      "tier_folder": "05_good_early_game",
+      "tags": [
+        "attack",
+        "common",
+        "early_game",
+        "forge"
+      ],
+      "slug": "wrought_in_war",
+      "file": "05_good_early_game/wrought_in_war.md"
+    },
+    "Orbit": {
+      "name": "Orbit",
+      "rarity": "uncommon",
+      "type": "Power",
+      "energy_cost": 2,
+      "star_cost": null,
+      "description": "Every 4 energy you spend, gain 1 vigor.",
+      "tier": "Strong powers but a bit harder to carry early",
+      "tier_folder": "06_strong_powers_but_harder_to_carry_early",
+      "tags": [
+        "power",
+        "uncommon"
+      ],
+      "slug": "orbit",
+      "file": "06_strong_powers_but_harder_to_carry_early/orbit.md"
+    },
+    "Royalties": {
+      "name": "Royalties",
+      "rarity": "rare",
+      "type": "Power",
+      "energy_cost": 1,
+      "star_cost": null,
+      "description": "At the end of combat, gain 30 Gold.",
+      "tier": "Strong powers but a bit harder to carry early",
+      "tier_folder": "06_strong_powers_but_harder_to_carry_early",
+      "tags": [
+        "power",
+        "rare"
+      ],
+      "slug": "royalties",
+      "file": "06_strong_powers_but_harder_to_carry_early/royalties.md"
+    },
+    "Celestial Might": {
+      "name": "Celestial Might",
+      "rarity": "common",
+      "type": "Attack",
+      "energy_cost": 2,
+      "star_cost": null,
+      "description": "Deal 6 damage 3 times.",
+      "tier": "Mediocre - preferably skip but you have to add something to the base deck at some point",
+      "tier_folder": "07_mediocre",
+      "tags": [
+        "attack",
+        "common"
+      ],
+      "slug": "celestial_might",
+      "file": "07_mediocre/celestial_might.md"
+    },
+    "Crescent Spear": {
+      "name": "Crescent Spear",
+      "rarity": "common",
+      "type": "Attack",
+      "energy_cost": 1,
+      "star_cost": 1,
+      "description": "Deal 6 damage. Deals 2 additional damage for ALL your cards that have a star cost.",
+      "tier": "Mediocre - preferably skip but you have to add something to the base deck at some point",
+      "tier_folder": "07_mediocre",
+      "tags": [
+        "attack",
+        "common"
+      ],
+      "slug": "crescent_spear",
+      "file": "07_mediocre/crescent_spear.md"
+    },
+    "Cosmic Indifference": {
+      "name": "Cosmic Indifference",
+      "rarity": "uncommon",
+      "type": "Skill",
+      "energy_cost": 1,
+      "star_cost": null,
+      "description": "Gain 6 Block. Put a card from your Discard Pile on top of your Draw Pile.",
+      "tier": "Mediocre - preferably skip but you have to add something to the base deck at some point",
+      "tier_folder": "07_mediocre",
+      "tags": [
+        "block",
+        "draw",
+        "skill",
+        "uncommon"
+      ],
+      "slug": "cosmic_indifference",
+      "file": "07_mediocre/cosmic_indifference.md"
+    },
+    "Glitterstream": {
+      "name": "Glitterstream",
+      "rarity": "common",
+      "type": "Skill",
+      "energy_cost": 2,
+      "star_cost": null,
+      "description": "Gain 11 Block. Next turn, gain 4 Block.",
+      "tier": "Mediocre - preferably skip but you have to add something to the base deck at some point",
+      "tier_folder": "07_mediocre",
+      "tags": [
+        "block",
+        "common",
+        "skill"
+      ],
+      "slug": "glitterstream",
+      "file": "07_mediocre/glitterstream.md"
+    },
+    "Hegemony": {
+      "name": "Hegemony",
+      "rarity": "uncommon",
+      "type": "Attack",
+      "energy_cost": 2,
+      "star_cost": null,
+      "description": "Deal 15 damage. Next turn, gain 2 energy.",
+      "tier": "Mediocre - preferably skip but you have to add something to the base deck at some point",
+      "tier_folder": "07_mediocre",
+      "tags": [
+        "attack",
+        "uncommon"
+      ],
+      "slug": "hegemony",
+      "file": "07_mediocre/hegemony.md"
+    },
+    "Manifest Authority": {
+      "name": "Manifest Authority",
+      "rarity": "uncommon",
+      "type": "Skill",
+      "energy_cost": 1,
+      "star_cost": null,
+      "description": "Gain 7 Block. Add 1 random Colorless card into your Hand.",
+      "tier": "Mediocre - preferably skip but you have to add something to the base deck at some point",
+      "tier_folder": "07_mediocre",
+      "tags": [
+        "block",
+        "card_generation",
+        "colorless",
+        "skill",
+        "uncommon"
+      ],
+      "slug": "manifest_authority",
+      "file": "07_mediocre/manifest_authority.md"
+    },
+    "Patter": {
+      "name": "Patter",
+      "rarity": "common",
+      "type": "Skill",
+      "energy_cost": 1,
+      "star_cost": null,
+      "description": "Gain 8 Block. Gain 2 Vigor.",
+      "tier": "Mediocre - preferably skip but you have to add something to the base deck at some point",
+      "tier_folder": "07_mediocre",
+      "tags": [
+        "block",
+        "common",
+        "skill"
+      ],
+      "slug": "patter",
+      "file": "07_mediocre/patter.md"
+    },
+    "Crush Under": {
+      "name": "Crush Under",
+      "rarity": "common",
+      "type": "Attack",
+      "energy_cost": 1,
+      "star_cost": null,
+      "description": "Deal 7 damage to ALL enemies. ALL enemies lose 1 Strength this turn.",
+      "tier": "Mediocre - preferably skip but you have to add something to the base deck at some point",
+      "tier_folder": "07_mediocre",
+      "tags": [
+        "aoe",
+        "attack",
+        "common",
+        "strength"
+      ],
+      "slug": "crush_under",
+      "file": "07_mediocre/crush_under.md"
+    },
+    "Knockout Blow": {
+      "name": "Knockout Blow",
+      "rarity": "uncommon",
+      "type": "Attack",
+      "energy_cost": 3,
+      "star_cost": null,
+      "description": "Deal 30 damage. If this kills an enemy, gain 5 stars.",
+      "tier": "Mediocre - preferably skip but you have to add something to the base deck at some point",
+      "tier_folder": "07_mediocre",
+      "tags": [
+        "attack",
+        "uncommon"
+      ],
+      "slug": "knockout_blow",
+      "file": "07_mediocre/knockout_blow.md"
+    },
+    "Arsenal": {
+      "name": "Arsenal",
+      "rarity": "rare",
+      "type": "Power",
+      "energy_cost": 1,
+      "star_cost": null,
+      "description": "Whenever you play a Colorless card, gain 1 Strength.",
+      "tier": "Good boss damage",
+      "tier_folder": "08_good_boss_damage",
+      "tags": [
+        "boss_damage",
+        "colorless",
+        "power",
+        "rare",
+        "strength"
+      ],
+      "slug": "arsenal",
+      "file": "08_good_boss_damage/arsenal.md"
+    },
+    "Kingly Kick": {
+      "name": "Kingly Kick",
+      "rarity": "uncommon",
+      "type": "Attack",
+      "energy_cost": 4,
+      "star_cost": null,
+      "description": "Deal 24 damage. Whenever you draw this card, reduce its cost by 1.",
+      "tier": "Good boss damage",
+      "tier_folder": "08_good_boss_damage",
+      "tags": [
+        "attack",
+        "boss_damage",
+        "draw",
+        "uncommon"
+      ],
+      "slug": "kingly_kick",
+      "file": "08_good_boss_damage/kingly_kick.md"
+    },
+    "Supermassive": {
+      "name": "Supermassive",
+      "rarity": "uncommon",
+      "type": "Attack",
+      "energy_cost": 1,
+      "star_cost": null,
+      "description": "Deal 5 damage. Deals 3 additional damage for each card you created this combat.",
+      "tier": "Good boss damage",
+      "tier_folder": "08_good_boss_damage",
+      "tags": [
+        "attack",
+        "boss_damage",
+        "card_generation",
+        "uncommon"
+      ],
+      "slug": "supermassive",
+      "file": "08_good_boss_damage/supermassive.md"
+    },
+    "Beat into Shape": {
+      "name": "Beat into Shape",
+      "rarity": "rare",
+      "type": "Attack",
+      "energy_cost": 1,
+      "star_cost": null,
+      "description": "Deal 5 damage. Forge 5. Forges an additional 5 for every other time you have hit the enemy this turn.",
+      "tier": "Desperate boss damage",
+      "tier_folder": "09_desperate_boss_damage",
+      "tags": [
+        "attack",
+        "boss_damage",
+        "forge",
+        "rare"
+      ],
+      "slug": "beat_into_shape",
+      "file": "09_desperate_boss_damage/beat_into_shape.md"
+    },
+    "Devastate": {
+      "name": "Devastate",
+      "rarity": "uncommon",
+      "type": "Attack",
+      "energy_cost": 1,
+      "star_cost": 4,
+      "description": "Deal 30 damage.",
+      "tier": "Desperate boss damage",
+      "tier_folder": "09_desperate_boss_damage",
+      "tags": [
+        "attack",
+        "boss_damage",
+        "uncommon"
+      ],
+      "slug": "devastate",
+      "file": "09_desperate_boss_damage/devastate.md"
+    },
+    "Kingly Punch": {
+      "name": "Kingly Punch",
+      "rarity": "uncommon",
+      "type": "Attack",
+      "energy_cost": 1,
+      "star_cost": null,
+      "description": "Deal 8 damage. Whenever you draw this card, increase its damage by 3 this combat.",
+      "tier": "Desperate boss damage",
+      "tier_folder": "09_desperate_boss_damage",
+      "tags": [
+        "attack",
+        "boss_damage",
+        "draw",
+        "uncommon"
+      ],
+      "slug": "kingly_punch",
+      "file": "09_desperate_boss_damage/kingly_punch.md"
+    },
+    "Furnace": {
+      "name": "Furnace",
+      "rarity": "uncommon",
+      "type": "Power",
+      "energy_cost": 1,
+      "star_cost": null,
+      "description": "At the start of your turn, Forge 4.",
+      "tier": "Desperate boss damage",
+      "tier_folder": "09_desperate_boss_damage",
+      "tags": [
+        "boss_damage",
+        "forge",
+        "power",
+        "uncommon"
+      ],
+      "slug": "furnace",
+      "file": "09_desperate_boss_damage/furnace.md"
+    },
+    "Sword Sage": {
+      "name": "Sword Sage",
+      "rarity": "rare",
+      "type": "Power",
+      "energy_cost": 2,
+      "star_cost": null,
+      "description": "Increase the cost of Sovereign Blade by 1. Sovereign Blade now hits an additional time.",
+      "tier": "Desperate boss damage",
+      "tier_folder": "09_desperate_boss_damage",
+      "tags": [
+        "boss_damage",
+        "power",
+        "rare",
+        "sovereign_blade"
+      ],
+      "slug": "sword_sage",
+      "file": "09_desperate_boss_damage/sword_sage.md"
+    },
+    "The Smith": {
+      "name": "The Smith",
+      "rarity": "rare",
+      "type": "Skill",
+      "energy_cost": 1,
+      "star_cost": 4,
+      "description": "Forge 30.",
+      "tier": "Desperate boss damage",
+      "tier_folder": "09_desperate_boss_damage",
+      "tags": [
+        "boss_damage",
+        "forge",
+        "rare",
+        "skill"
+      ],
+      "slug": "the_smith",
+      "file": "09_desperate_boss_damage/the_smith.md"
+    },
+    "Black Hole": {
+      "name": "Black Hole",
+      "rarity": "uncommon",
+      "type": "Power",
+      "energy_cost": 1,
+      "star_cost": null,
+      "description": "Whenever you spend or gain a star, deal 3 damage to ALL enemies.",
+      "tier": "Some niche uses",
+      "tier_folder": "10_some_niche_uses",
+      "tags": [
+        "aoe",
+        "power",
+        "uncommon"
+      ],
+      "slug": "black_hole",
+      "file": "10_some_niche_uses/black_hole.md"
+    },
+    "Heirloom Hammer": {
+      "name": "Heirloom Hammer",
+      "rarity": "rare",
+      "type": "Attack",
+      "energy_cost": 2,
+      "star_cost": null,
+      "description": "Deal 17 damage. Choose a Colorless card in your Hand. Add a copy of that card into your Hand.",
+      "tier": "Some niche uses",
+      "tier_folder": "10_some_niche_uses",
+      "tags": [
+        "attack",
+        "card_generation",
+        "colorless",
+        "rare"
+      ],
+      "slug": "heirloom_hammer",
+      "file": "10_some_niche_uses/heirloom_hammer.md"
+    },
+    "Seeking Edge": {
+      "name": "Seeking Edge",
+      "rarity": "rare",
+      "type": "Power",
+      "energy_cost": 1,
+      "star_cost": null,
+      "description": "Forge 7. Sovereign Blade now deals damage to ALL enemies.",
+      "tier": "Some niche uses",
+      "tier_folder": "10_some_niche_uses",
+      "tags": [
+        "aoe",
+        "forge",
+        "power",
+        "rare",
+        "sovereign_blade"
+      ],
+      "slug": "seeking_edge",
+      "file": "10_some_niche_uses/seeking_edge.md"
+    },
+    "Comet": {
+      "name": "Comet",
+      "rarity": "rare",
+      "type": "Attack",
+      "energy_cost": 0,
+      "star_cost": 5,
+      "description": "Deal 33 damage. Apply 3 Weak. Apply 3 Vulnerable.",
+      "tier": "Some niche uses",
+      "tier_folder": "10_some_niche_uses",
+      "tags": [
+        "attack",
+        "debuff",
+        "rare"
+      ],
+      "slug": "comet",
+      "file": "10_some_niche_uses/comet.md"
+    },
+    "Foregone Conclusion": {
+      "name": "Foregone Conclusion",
+      "rarity": "uncommon",
+      "type": "Skill",
+      "energy_cost": 1,
+      "star_cost": null,
+      "description": "Next turn, put 2 cards from your Draw Pile into your Hand.",
+      "tier": "Some niche uses",
+      "tier_folder": "10_some_niche_uses",
+      "tags": [
+        "draw",
+        "skill",
+        "uncommon"
+      ],
+      "slug": "foregone_conclusion",
+      "file": "10_some_niche_uses/foregone_conclusion.md"
+    },
+    "Glimmer": {
+      "name": "Glimmer",
+      "rarity": "uncommon",
+      "type": "Skill",
+      "energy_cost": 1,
+      "star_cost": null,
+      "description": "Draw 3 cards. Put 1 card from your Hand on top of your Draw Pile.",
+      "tier": "Some niche uses",
+      "tier_folder": "10_some_niche_uses",
+      "tags": [
+        "draw",
+        "skill",
+        "uncommon"
+      ],
+      "slug": "glimmer",
+      "file": "10_some_niche_uses/glimmer.md"
+    },
+    "Heavenly Drill": {
+      "name": "Heavenly Drill",
+      "rarity": "rare",
+      "type": "Attack",
+      "energy_cost": "X",
+      "star_cost": null,
+      "description": "Deal 8 damage X times. Double X if it is 4 or more.",
+      "tier": "Some niche uses",
+      "tier_folder": "10_some_niche_uses",
+      "tags": [
+        "attack",
+        "rare"
+      ],
+      "slug": "heavenly_drill",
+      "file": "10_some_niche_uses/heavenly_drill.md"
+    },
+    "Lunar Blast": {
+      "name": "Lunar Blast",
+      "rarity": "uncommon",
+      "type": "Attack",
+      "energy_cost": 0,
+      "star_cost": null,
+      "description": "Deal 4 damage for each Skill already played this turn.",
+      "tier": "Some niche uses",
+      "tier_folder": "10_some_niche_uses",
+      "tags": [
+        "attack",
+        "uncommon"
+      ],
+      "slug": "lunar_blast",
+      "file": "10_some_niche_uses/lunar_blast.md"
+    },
+    "Make It So": {
+      "name": "Make It So",
+      "rarity": "rare",
+      "type": "Attack",
+      "energy_cost": 0,
+      "star_cost": null,
+      "description": "Deal 6 damage. Every 3 Skills you play in a turn, put this into your Hand.",
+      "tier": "Some niche uses",
+      "tier_folder": "10_some_niche_uses",
+      "tags": [
+        "attack",
+        "rare"
+      ],
+      "slug": "make_it_so",
+      "file": "10_some_niche_uses/make_it_so.md"
+    },
+    "Pale Blue Dot": {
+      "name": "Pale Blue Dot",
+      "rarity": "uncommon",
+      "type": "Power",
+      "energy_cost": 1,
+      "star_cost": null,
+      "description": "If you play 5 or more cards in a turn, draw 1 card at the start of your next turn.",
+      "tier": "Some niche uses",
+      "tier_folder": "10_some_niche_uses",
+      "tags": [
+        "draw",
+        "power",
+        "uncommon"
+      ],
+      "slug": "pale_blue_dot",
+      "file": "10_some_niche_uses/pale_blue_dot.md"
+    },
+    "Parry": {
+      "name": "Parry",
+      "rarity": "uncommon",
+      "type": "Power",
+      "energy_cost": 1,
+      "star_cost": null,
+      "description": "Whenever you play Sovereign Blade, gain 6 Block.",
+      "tier": "Some niche uses",
+      "tier_folder": "10_some_niche_uses",
+      "tags": [
+        "block",
+        "power",
+        "sovereign_blade",
+        "uncommon"
+      ],
+      "slug": "parry",
+      "file": "10_some_niche_uses/parry.md"
+    },
+    "Hidden Cache": {
+      "name": "Hidden Cache",
+      "rarity": "common",
+      "type": "Skill",
+      "energy_cost": 1,
+      "star_cost": null,
+      "description": "Gain 1 star. Next turn, gain 3 stars.",
+      "tier": "Some niche uses",
+      "tier_folder": "10_some_niche_uses",
+      "tags": [
+        "common",
+        "skill",
+        "star_gain"
+      ],
+      "slug": "hidden_cache",
+      "file": "10_some_niche_uses/hidden_cache.md"
+    },
+    "Genesis": {
+      "name": "Genesis",
+      "rarity": "rare",
+      "type": "Power",
+      "energy_cost": 2,
+      "star_cost": null,
+      "description": "At the start of your turn, gain 2 stars.",
+      "tier": "Some niche uses",
+      "tier_folder": "10_some_niche_uses",
+      "tags": [
+        "power",
+        "rare",
+        "star_gain"
+      ],
+      "slug": "genesis",
+      "file": "10_some_niche_uses/genesis.md"
+    },
+    "Alignment": {
+      "name": "Alignment",
+      "rarity": "uncommon",
+      "type": "Skill",
+      "energy_cost": 0,
+      "star_cost": 2,
+      "description": "Gain 2 energy.",
+      "tier": "Some niche uses",
+      "tier_folder": "10_some_niche_uses",
+      "tags": [
+        "skill",
+        "uncommon"
+      ],
+      "slug": "alignment",
+      "file": "10_some_niche_uses/alignment.md"
+    },
+    "BEGONE!": {
+      "name": "BEGONE!",
+      "rarity": "common",
+      "type": "Attack",
+      "energy_cost": 1,
+      "star_cost": null,
+      "description": "Deal 4 damage. Choose a card in your Hand to Transform into Minion Dive Bomb.",
+      "tier": "Some niche uses",
+      "tier_folder": "10_some_niche_uses",
+      "tags": [
+        "attack",
+        "common",
+        "transform"
+      ],
+      "slug": "begone",
+      "file": "10_some_niche_uses/begone.md"
+    },
+    "Stardust": {
+      "name": "Stardust",
+      "rarity": "uncommon",
+      "type": "Attack",
+      "energy_cost": 0,
+      "star_cost": "X",
+      "description": "Deal 5 damage to a random enemy X times.",
+      "tier": "Some niche uses",
+      "tier_folder": "10_some_niche_uses",
+      "tags": [
+        "attack",
+        "uncommon"
+      ],
+      "slug": "stardust",
+      "file": "10_some_niche_uses/stardust.md"
+    },
+    "Summon Forth": {
+      "name": "Summon Forth",
+      "rarity": "uncommon",
+      "type": "Skill",
+      "energy_cost": 1,
+      "star_cost": null,
+      "description": "Forge 8. Put Sovereign Blade into your Hand from anywhere.",
+      "tier": "Some niche uses",
+      "tier_folder": "10_some_niche_uses",
+      "tags": [
+        "forge",
+        "skill",
+        "sovereign_blade",
+        "uncommon"
+      ],
+      "slug": "summon_forth",
+      "file": "10_some_niche_uses/summon_forth.md"
+    },
+    "Decisions, Decisions": {
+      "name": "Decisions, Decisions",
+      "rarity": "rare",
+      "type": "Skill",
+      "energy_cost": 0,
+      "star_cost": 6,
+      "description": "Draw 3 cards. Choose a Skill in your Hand and play it 3 times. Exhaust.",
+      "tier": "Some niche uses",
+      "tier_folder": "10_some_niche_uses",
+      "tags": [
+        "draw",
+        "rare",
+        "skill"
+      ],
+      "slug": "decisions_decisions",
+      "file": "10_some_niche_uses/decisions_decisions.md"
+    },
+    "Conqueror": {
+      "name": "Conqueror",
+      "rarity": "uncommon",
+      "type": "Skill",
+      "energy_cost": 1,
+      "star_cost": null,
+      "description": "Forge 3. Sovereign Blade deals double damage to the enemy this turn.",
+      "tier": "Skip in most cases",
+      "tier_folder": "11_skip_in_most_cases",
+      "tags": [
+        "forge",
+        "skill",
+        "sovereign_blade",
+        "uncommon"
+      ],
+      "slug": "conqueror",
+      "file": "11_skip_in_most_cases/conqueror.md"
+    },
+    "Neutron Aegis": {
+      "name": "Neutron Aegis",
+      "rarity": "rare",
+      "type": "Power",
+      "energy_cost": 1,
+      "star_cost": 5,
+      "description": "Gain 8 Plating.",
+      "tier": "Skip in most cases",
+      "tier_folder": "11_skip_in_most_cases",
+      "tags": [
+        "power",
+        "rare"
+      ],
+      "slug": "neutron_aegis",
+      "file": "11_skip_in_most_cases/neutron_aegis.md"
+    },
+    "Monarch's Gaze": {
+      "name": "Monarch's Gaze",
+      "rarity": "rare",
+      "type": "Power",
+      "energy_cost": 3,
+      "star_cost": null,
+      "description": "Whenever you attack an enemy, it loses 1 Strength this turn.",
+      "tier": "Skip in most cases",
+      "tier_folder": "11_skip_in_most_cases",
+      "tags": [
+        "power",
+        "rare",
+        "strength"
+      ],
+      "slug": "monarch_s_gaze",
+      "file": "11_skip_in_most_cases/monarch_s_gaze.md"
+    },
+    "Terraforming": {
+      "name": "Terraforming",
+      "rarity": "uncommon",
+      "type": "Skill",
+      "energy_cost": 1,
+      "star_cost": null,
+      "description": "Gain 6 Vigor.",
+      "tier": "Skip in most cases",
+      "tier_folder": "11_skip_in_most_cases",
+      "tags": [
+        "skill",
+        "uncommon"
+      ],
+      "slug": "terraforming",
+      "file": "11_skip_in_most_cases/terraforming.md"
+    },
+    "Shining Strike": {
+      "name": "Shining Strike",
+      "rarity": "uncommon",
+      "type": "Attack",
+      "energy_cost": 1,
+      "star_cost": null,
+      "description": "Deal 8 damage. Gain 1 star. Put this card on top of your Draw Pile.",
+      "tier": "Skip in most cases",
+      "tier_folder": "11_skip_in_most_cases",
+      "tags": [
+        "attack",
+        "draw",
+        "star_gain",
+        "uncommon"
+      ],
+      "slug": "shining_strike",
+      "file": "11_skip_in_most_cases/shining_strike.md"
+    },
+    "Solar Strike": {
+      "name": "Solar Strike",
+      "rarity": "common",
+      "type": "Attack",
+      "energy_cost": 1,
+      "star_cost": null,
+      "description": "Deal 8 damage. Gain 1 star.",
+      "tier": "Skip in most cases",
+      "tier_folder": "11_skip_in_most_cases",
+      "tags": [
+        "attack",
+        "common",
+        "star_gain"
+      ],
+      "slug": "solar_strike",
+      "file": "11_skip_in_most_cases/solar_strike.md"
+    },
+    "Resonance": {
+      "name": "Resonance",
+      "rarity": "uncommon",
+      "type": "Skill",
+      "energy_cost": 1,
+      "star_cost": 3,
+      "description": "Gain 1 Strength. ALL enemies lose 1 Strength.",
+      "tier": "Skip in most cases",
+      "tier_folder": "11_skip_in_most_cases",
+      "tags": [
+        "aoe",
+        "skill",
+        "strength",
+        "uncommon"
+      ],
+      "slug": "resonance",
+      "file": "11_skip_in_most_cases/resonance.md"
+    },
+    "Prophesize": {
+      "name": "Prophesize",
+      "rarity": "uncommon",
+      "type": "Skill",
+      "energy_cost": 2,
+      "star_cost": null,
+      "description": "Draw 6 cards.",
+      "tier": "Skip in most cases",
+      "tier_folder": "11_skip_in_most_cases",
+      "tags": [
+        "draw",
+        "skill",
+        "uncommon"
+      ],
+      "slug": "prophesize",
+      "file": "11_skip_in_most_cases/prophesize.md"
+    },
+    "Guiding Star": {
+      "name": "Guiding Star",
+      "rarity": "common",
+      "type": "Attack",
+      "energy_cost": 1,
+      "star_cost": 2,
+      "description": "Deal 12 damage. Next turn, draw 2 cards.",
+      "tier": "Skip in most cases",
+      "tier_folder": "11_skip_in_most_cases",
+      "tags": [
+        "attack",
+        "common",
+        "draw"
+      ],
+      "slug": "guiding_star",
+      "file": "11_skip_in_most_cases/guiding_star.md"
+    },
+    "I Am Invincible": {
+      "name": "I Am Invincible",
+      "rarity": "rare",
+      "type": "Skill",
+      "energy_cost": 1,
+      "star_cost": null,
+      "description": "Gain 9 Block. At the end of your turn, if this is on top of your Draw Pile, play it.",
+      "tier": "Skip in most cases",
+      "tier_folder": "11_skip_in_most_cases",
+      "tags": [
+        "block",
+        "draw",
+        "rare",
+        "skill"
+      ],
+      "slug": "i_am_invincible",
+      "file": "11_skip_in_most_cases/i_am_invincible.md"
+    },
+    "Monologue": {
+      "name": "Monologue",
+      "rarity": "uncommon",
+      "type": "Skill",
+      "energy_cost": 0,
+      "star_cost": null,
+      "description": "Whenever you play a card this turn, gain 1 Strength this turn.",
+      "tier": "Skip in most cases",
+      "tier_folder": "11_skip_in_most_cases",
+      "tags": [
+        "skill",
+        "strength",
+        "uncommon"
+      ],
+      "slug": "monologue",
+      "file": "11_skip_in_most_cases/monologue.md"
+    },
+    "Photon Cut": {
+      "name": "Photon Cut",
+      "rarity": "common",
+      "type": "Attack",
+      "energy_cost": 1,
+      "star_cost": null,
+      "description": "Deal 10 damage. Draw 1 card. Put 1 card from your Hand on top of your Draw Pile.",
+      "tier": "Skip in most cases",
+      "tier_folder": "11_skip_in_most_cases",
+      "tags": [
+        "attack",
+        "common",
+        "draw"
+      ],
+      "slug": "photon_cut",
+      "file": "11_skip_in_most_cases/photon_cut.md"
+    },
+    "Spoils of Battle": {
+      "name": "Spoils of Battle",
+      "rarity": "common",
+      "type": "Skill",
+      "energy_cost": 1,
+      "star_cost": null,
+      "description": "Forge 10.",
+      "tier": "Skip in most cases",
+      "tier_folder": "11_skip_in_most_cases",
+      "tags": [
+        "common",
+        "forge",
+        "skill"
+      ],
+      "slug": "spoils_of_battle",
+      "file": "11_skip_in_most_cases/spoils_of_battle.md"
+    },
+    "Seven Stars": {
+      "name": "Seven Stars",
+      "rarity": "rare",
+      "type": "Attack",
+      "energy_cost": 2,
+      "star_cost": 7,
+      "description": "Deal 7 damage to ALL enemies 7 times.",
+      "tier": "Skip in most cases",
+      "tier_folder": "11_skip_in_most_cases",
+      "tags": [
+        "aoe",
+        "attack",
+        "rare"
+      ],
+      "slug": "seven_stars",
+      "file": "11_skip_in_most_cases/seven_stars.md"
+    }
+  }
+}

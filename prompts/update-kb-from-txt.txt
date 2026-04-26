@@ -1,0 +1,14 @@
+Create or update the knowledge base <folder> using the following text file <file>.
+
+This file comments on the strategy for playing the game slay the spire 2. The cards are already indexed in the knowledgebase folder, so now you will 
+(1) index the text in the file supplied into chapters/sections
+(2) store metadata about card picks for easy retrieval
+(3) make other generic game advice easily queryable
+
+Example queries:
+
+How should I path mid Act 1 if I am below 10hp and have fought 1 elite? 
+What are some good relics to prioritize? 
+Which neow boons are the best to pick? 
+What card synergies should I be looking for mid game? 
+How do I know if I need more star generation? 

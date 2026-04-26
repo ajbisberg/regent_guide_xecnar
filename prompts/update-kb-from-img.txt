@@ -1,0 +1,16 @@
+Process the following <image> to make a guide for the popular video game slay the spire 2. The image is structured as a tier list, with tiers defined on the left and the right has cards in each tier. You should do the following:
+
+(1) extract the text from the image.
+(2) create a knowledge base folder called <guide_name>
+(3) In this folder create sub-folders based on each tier of the tier list
+(4) Extract the data from each card and save it in the tiered folder
+  - the top left of the card in the energy cost (a yellow sun), below that is the star cost (a blue/gray shuriken shape). to the right is the card title, below the card image is the card type (attack, skill, power), and below that is the description of what the card does.
+  - gray outline cards are common, blue outline is uncommon, gold is rare 
+    - Example, Black Hole is uncommon, Comet is rare, and BEGONE! is common.
+(5) Construct some sort of index file so it will be easy for you (a coding agent) to retrieve information from the knowledge base. 
+
+Example queries: 
+
+What tier is Black Hole? 
+What are some good common cards for boss damage?
+What are some good cards that generate block?

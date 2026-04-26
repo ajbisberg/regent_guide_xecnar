@@ -1,0 +1,83 @@
+name	tier	rarity	type	energy_cost	star_cost	tags	file	description
+Astral Pulse	"""The cards"" - Completely overstatted"	common	Attack	0	3	aoe,attack,common	01_the_cards_completely_overstatted/astral_pulse.md	Deal 14 damage to ALL enemies.
+Big Bang	"""The cards"" - Completely overstatted"	rare	Skill	0		draw,forge,rare,skill	01_the_cards_completely_overstatted/big_bang.md	Draw 1 card. Gain 1 energy. Gain 1 vigor. Forge 5. Exhaust.
+Reflect	"""The cards"" - Completely overstatted"	uncommon	Skill	1	3	block,skill,uncommon	01_the_cards_completely_overstatted/reflect.md	Gain 17 Block. Blocked attack damage is reflected to your attacker this turn.
+Bulwark	"""The cards"" - Completely overstatted"	uncommon	Skill	2		block,forge,skill,uncommon	01_the_cards_completely_overstatted/bulwark.md	Gain 13 Block. Forge 10.
+Crash Landing	"""The cards"" - Completely overstatted"	rare	Attack	1		aoe,attack,rare	01_the_cards_completely_overstatted/crash_landing.md	Deal 21 damage to ALL enemies. Fill your Hand with Debris.
+GUARDS!!!	"""The cards"" - Completely overstatted"	rare	Skill	2		rare,skill,transform	01_the_cards_completely_overstatted/guards.md	Transform any number of cards in your Hand into Minion Sacrifice. Exhaust.
+Meteor Shower	"""The cards"" - Completely overstatted"	ancient	Attack	0	2	ancient,aoe,attack,debuff	01_the_cards_completely_overstatted/meteor_shower.md	Deal 14 damage to ALL enemies. Apply 2 Weak and 2 Vulnerable to ALL enemies.
+Child of the Stars	Broken block engine	uncommon	Power	1		block,block_engine,power,uncommon	02_broken_block_engine/child_of_the_stars.md	Whenever you spend stars, gain 2 Block for each star spent.
+Pillar of Creation	Broken block engine	uncommon	Power	1		block,block_engine,card_generation,power,uncommon	02_broken_block_engine/pillar_of_creation.md	Whenever you create a card, gain 3 Block.
+Spectrum Shift	Very strong powers - worth picking even early	uncommon	Power	2		card_generation,colorless,power,uncommon	03_very_strong_powers_worth_picking_even_early/spectrum_shift.md	At the start of your turn, add 1 random Colorless card into your Hand.
+Void Form	Very strong powers - worth picking even early	rare	Power	3		power,rare	03_very_strong_powers_worth_picking_even_early/void_form.md	End your turn. The first 2 cards you play each turn are free to play.
+Tyranny	Very strong powers - worth picking even early	rare	Power	1		draw,power,rare	03_very_strong_powers_worth_picking_even_early/tyranny.md	At the start of your turn, draw 1 card and Exhaust 1 card from your Hand.
+Convergence	Generally good (Gamble is only good upgraded)	uncommon	Skill	1		retain,skill,uncommon	04_generally_good/convergence.md	Next turn, gain 1 energy and 1 star. Retain your Hand this turn.
+CHARGE!!	Generally good (Gamble is only good upgraded)	uncommon	Skill	1		draw,skill,transform,uncommon	04_generally_good/charge.md	Choose 2 cards in your Draw Pile to Transform into Minion Strikes.
+Bundle of Joy	Generally good (Gamble is only good upgraded)	rare	Skill	2		card_generation,colorless,rare,skill	04_generally_good/bundle_of_joy.md	Add 3 random Colorless cards into your Hand. Exhaust.
+Dying Star	Generally good (Gamble is only good upgraded)	uncommon	Attack	1	3	aoe,attack,strength,uncommon	04_generally_good/dying_star.md	Ethereal. Deal 9 damage to ALL enemies. ALL enemies lose 9 Strength this turn.
+Gamma Blast	Generally good (Gamble is only good upgraded)	uncommon	Attack	0	3	attack,debuff,uncommon	04_generally_good/gamma_blast.md	Deal 13 damage. Apply 2 Weak. Apply 2 Vulnerable.
+Gather Light	Generally good (Gamble is only good upgraded)	common	Skill	1		block,common,skill,star_gain	04_generally_good/gather_light.md	Gain 7 Block. Gain 1 star.
+Glow	Generally good (Gamble is only good upgraded)	common	Skill	1		common,draw,skill,star_gain	04_generally_good/glow.md	Gain 1 star. Draw 2 cards.
+Know Thy Place	Generally good (Gamble is only good upgraded)	common	Skill	0		common,debuff,skill	04_generally_good/know_thy_place.md	Apply 1 Weak. Apply 1 Vulnerable. Exhaust.
+Particle Wall	Generally good (Gamble is only good upgraded)	uncommon	Skill	0	2	block,skill,uncommon	04_generally_good/particle_wall.md	Gain 9 Block. Return this card to your Hand.
+Quasar	Generally good (Gamble is only good upgraded)	uncommon	Skill	0	2	card_generation,colorless,skill,uncommon	04_generally_good/quasar.md	Choose 1 of 3 random Colorless cards to add into your Hand.
+Radiate	Generally good (Gamble is only good upgraded)	uncommon	Attack	0		aoe,attack,uncommon	04_generally_good/radiate.md	Deal 3 damage to ALL enemies for each star gained this turn.
+Bombardment	Generally good (Gamble is only good upgraded)	rare	Attack	3		attack,rare	04_generally_good/bombardment.md	Deal 18 damage. At the start of your turn, play this from the Exhaust Pile. Exhaust.
+The Sealed Throne	Generally good (Gamble is only good upgraded)	ancient	Power	1	3	ancient,power,star_gain	04_generally_good/the_sealed_throne.md	Whenever you play a card, gain 1 star.
+Royal Gamble	Generally good (Gamble is only good upgraded)	uncommon	Skill	0	5	skill,star_gain,uncommon	04_generally_good/royal_gamble.md	Gain 9 stars. Exhaust.
+Collision Course	Good early game - pick 1 or 2 if there's no overstatted cards yet	common	Attack	0		attack,card_generation,common,early_game	05_good_early_game/collision_course.md	Deal 9 damage. Add a Debris into your Hand.
+Cloak of Stars	Good early game - pick 1 or 2 if there's no overstatted cards yet	common	Skill	0	1	block,common,early_game,skill	05_good_early_game/cloak_of_stars.md	Gain 7 Block.
+Refine Blade	Good early game - pick 1 or 2 if there's no overstatted cards yet	common	Skill	1		common,early_game,forge,skill	05_good_early_game/refine_blade.md	Forge 6. Next turn, gain 1 energy.
+Wrought in War	Good early game - pick 1 or 2 if there's no overstatted cards yet	common	Attack	1		attack,common,early_game,forge	05_good_early_game/wrought_in_war.md	Deal 7 damage. Forge 5.
+Orbit	Strong powers but a bit harder to carry early	uncommon	Power	2		power,uncommon	06_strong_powers_but_harder_to_carry_early/orbit.md	Every 4 energy you spend, gain 1 vigor.
+Royalties	Strong powers but a bit harder to carry early	rare	Power	1		power,rare	06_strong_powers_but_harder_to_carry_early/royalties.md	At the end of combat, gain 30 Gold.
+Celestial Might	Mediocre - preferably skip but you have to add something to the base deck at some point	common	Attack	2		attack,common	07_mediocre/celestial_might.md	Deal 6 damage 3 times.
+Crescent Spear	Mediocre - preferably skip but you have to add something to the base deck at some point	common	Attack	1	1	attack,common	07_mediocre/crescent_spear.md	Deal 6 damage. Deals 2 additional damage for ALL your cards that have a star cost.
+Cosmic Indifference	Mediocre - preferably skip but you have to add something to the base deck at some point	uncommon	Skill	1		block,draw,skill,uncommon	07_mediocre/cosmic_indifference.md	Gain 6 Block. Put a card from your Discard Pile on top of your Draw Pile.
+Glitterstream	Mediocre - preferably skip but you have to add something to the base deck at some point	common	Skill	2		block,common,skill	07_mediocre/glitterstream.md	Gain 11 Block. Next turn, gain 4 Block.
+Hegemony	Mediocre - preferably skip but you have to add something to the base deck at some point	uncommon	Attack	2		attack,uncommon	07_mediocre/hegemony.md	Deal 15 damage. Next turn, gain 2 energy.
+Manifest Authority	Mediocre - preferably skip but you have to add something to the base deck at some point	uncommon	Skill	1		block,card_generation,colorless,skill,uncommon	07_mediocre/manifest_authority.md	Gain 7 Block. Add 1 random Colorless card into your Hand.
+Patter	Mediocre - preferably skip but you have to add something to the base deck at some point	common	Skill	1		block,common,skill	07_mediocre/patter.md	Gain 8 Block. Gain 2 Vigor.
+Crush Under	Mediocre - preferably skip but you have to add something to the base deck at some point	common	Attack	1		aoe,attack,common,strength	07_mediocre/crush_under.md	Deal 7 damage to ALL enemies. ALL enemies lose 1 Strength this turn.
+Knockout Blow	Mediocre - preferably skip but you have to add something to the base deck at some point	uncommon	Attack	3		attack,uncommon	07_mediocre/knockout_blow.md	Deal 30 damage. If this kills an enemy, gain 5 stars.
+Arsenal	Good boss damage	rare	Power	1		boss_damage,colorless,power,rare,strength	08_good_boss_damage/arsenal.md	Whenever you play a Colorless card, gain 1 Strength.
+Kingly Kick	Good boss damage	uncommon	Attack	4		attack,boss_damage,draw,uncommon	08_good_boss_damage/kingly_kick.md	Deal 24 damage. Whenever you draw this card, reduce its cost by 1.
+Supermassive	Good boss damage	uncommon	Attack	1		attack,boss_damage,card_generation,uncommon	08_good_boss_damage/supermassive.md	Deal 5 damage. Deals 3 additional damage for each card you created this combat.
+Beat into Shape	Desperate boss damage	rare	Attack	1		attack,boss_damage,forge,rare	09_desperate_boss_damage/beat_into_shape.md	Deal 5 damage. Forge 5. Forges an additional 5 for every other time you have hit the enemy this turn.
+Devastate	Desperate boss damage	uncommon	Attack	1	4	attack,boss_damage,uncommon	09_desperate_boss_damage/devastate.md	Deal 30 damage.
+Kingly Punch	Desperate boss damage	uncommon	Attack	1		attack,boss_damage,draw,uncommon	09_desperate_boss_damage/kingly_punch.md	Deal 8 damage. Whenever you draw this card, increase its damage by 3 this combat.
+Furnace	Desperate boss damage	uncommon	Power	1		boss_damage,forge,power,uncommon	09_desperate_boss_damage/furnace.md	At the start of your turn, Forge 4.
+Sword Sage	Desperate boss damage	rare	Power	2		boss_damage,power,rare,sovereign_blade	09_desperate_boss_damage/sword_sage.md	Increase the cost of Sovereign Blade by 1. Sovereign Blade now hits an additional time.
+The Smith	Desperate boss damage	rare	Skill	1	4	boss_damage,forge,rare,skill	09_desperate_boss_damage/the_smith.md	Forge 30.
+Black Hole	Some niche uses	uncommon	Power	1		aoe,power,uncommon	10_some_niche_uses/black_hole.md	Whenever you spend or gain a star, deal 3 damage to ALL enemies.
+Heirloom Hammer	Some niche uses	rare	Attack	2		attack,card_generation,colorless,rare	10_some_niche_uses/heirloom_hammer.md	Deal 17 damage. Choose a Colorless card in your Hand. Add a copy of that card into your Hand.
+Seeking Edge	Some niche uses	rare	Power	1		aoe,forge,power,rare,sovereign_blade	10_some_niche_uses/seeking_edge.md	Forge 7. Sovereign Blade now deals damage to ALL enemies.
+Comet	Some niche uses	rare	Attack	0	5	attack,debuff,rare	10_some_niche_uses/comet.md	Deal 33 damage. Apply 3 Weak. Apply 3 Vulnerable.
+Foregone Conclusion	Some niche uses	uncommon	Skill	1		draw,skill,uncommon	10_some_niche_uses/foregone_conclusion.md	Next turn, put 2 cards from your Draw Pile into your Hand.
+Glimmer	Some niche uses	uncommon	Skill	1		draw,skill,uncommon	10_some_niche_uses/glimmer.md	Draw 3 cards. Put 1 card from your Hand on top of your Draw Pile.
+Heavenly Drill	Some niche uses	rare	Attack	X		attack,rare	10_some_niche_uses/heavenly_drill.md	Deal 8 damage X times. Double X if it is 4 or more.
+Lunar Blast	Some niche uses	uncommon	Attack	0		attack,uncommon	10_some_niche_uses/lunar_blast.md	Deal 4 damage for each Skill already played this turn.
+Make It So	Some niche uses	rare	Attack	0		attack,rare	10_some_niche_uses/make_it_so.md	Deal 6 damage. Every 3 Skills you play in a turn, put this into your Hand.
+Pale Blue Dot	Some niche uses	uncommon	Power	1		draw,power,uncommon	10_some_niche_uses/pale_blue_dot.md	If you play 5 or more cards in a turn, draw 1 card at the start of your next turn.
+Parry	Some niche uses	uncommon	Power	1		block,power,sovereign_blade,uncommon	10_some_niche_uses/parry.md	Whenever you play Sovereign Blade, gain 6 Block.
+Hidden Cache	Some niche uses	common	Skill	1		common,skill,star_gain	10_some_niche_uses/hidden_cache.md	Gain 1 star. Next turn, gain 3 stars.
+Genesis	Some niche uses	rare	Power	2		power,rare,star_gain	10_some_niche_uses/genesis.md	At the start of your turn, gain 2 stars.
+Alignment	Some niche uses	uncommon	Skill	0	2	skill,uncommon	10_some_niche_uses/alignment.md	Gain 2 energy.
+BEGONE!	Some niche uses	common	Attack	1		attack,common,transform	10_some_niche_uses/begone.md	Deal 4 damage. Choose a card in your Hand to Transform into Minion Dive Bomb.
+Stardust	Some niche uses	uncommon	Attack	0	X	attack,uncommon	10_some_niche_uses/stardust.md	Deal 5 damage to a random enemy X times.
+Summon Forth	Some niche uses	uncommon	Skill	1		forge,skill,sovereign_blade,uncommon	10_some_niche_uses/summon_forth.md	Forge 8. Put Sovereign Blade into your Hand from anywhere.
+Decisions, Decisions	Some niche uses	rare	Skill	0	6	draw,rare,skill	10_some_niche_uses/decisions_decisions.md	Draw 3 cards. Choose a Skill in your Hand and play it 3 times. Exhaust.
+Conqueror	Skip in most cases	uncommon	Skill	1		forge,skill,sovereign_blade,uncommon	11_skip_in_most_cases/conqueror.md	Forge 3. Sovereign Blade deals double damage to the enemy this turn.
+Neutron Aegis	Skip in most cases	rare	Power	1	5	power,rare	11_skip_in_most_cases/neutron_aegis.md	Gain 8 Plating.
+Monarch's Gaze	Skip in most cases	rare	Power	3		power,rare,strength	11_skip_in_most_cases/monarch_s_gaze.md	Whenever you attack an enemy, it loses 1 Strength this turn.
+Terraforming	Skip in most cases	uncommon	Skill	1		skill,uncommon	11_skip_in_most_cases/terraforming.md	Gain 6 Vigor.
+Shining Strike	Skip in most cases	uncommon	Attack	1		attack,draw,star_gain,uncommon	11_skip_in_most_cases/shining_strike.md	Deal 8 damage. Gain 1 star. Put this card on top of your Draw Pile.
+Solar Strike	Skip in most cases	common	Attack	1		attack,common,star_gain	11_skip_in_most_cases/solar_strike.md	Deal 8 damage. Gain 1 star.
+Resonance	Skip in most cases	uncommon	Skill	1	3	aoe,skill,strength,uncommon	11_skip_in_most_cases/resonance.md	Gain 1 Strength. ALL enemies lose 1 Strength.
+Prophesize	Skip in most cases	uncommon	Skill	2		draw,skill,uncommon	11_skip_in_most_cases/prophesize.md	Draw 6 cards.
+Guiding Star	Skip in most cases	common	Attack	1	2	attack,common,draw	11_skip_in_most_cases/guiding_star.md	Deal 12 damage. Next turn, draw 2 cards.
+I Am Invincible	Skip in most cases	rare	Skill	1		block,draw,rare,skill	11_skip_in_most_cases/i_am_invincible.md	Gain 9 Block. At the end of your turn, if this is on top of your Draw Pile, play it.
+Monologue	Skip in most cases	uncommon	Skill	0		skill,strength,uncommon	11_skip_in_most_cases/monologue.md	Whenever you play a card this turn, gain 1 Strength this turn.
+Photon Cut	Skip in most cases	common	Attack	1		attack,common,draw	11_skip_in_most_cases/photon_cut.md	Deal 10 damage. Draw 1 card. Put 1 card from your Hand on top of your Draw Pile.
+Spoils of Battle	Skip in most cases	common	Skill	1		common,forge,skill	11_skip_in_most_cases/spoils_of_battle.md	Forge 10.
+Seven Stars	Skip in most cases	rare	Attack	2	7	aoe,attack,rare	11_skip_in_most_cases/seven_stars.md	Deal 7 damage to ALL enemies 7 times.
